@@ -1,0 +1,8 @@
+# Preserve byte-verified catalogs, frozen models and managed ArchBase bundles.
+# The project was initially authored with Windows line endings; do not rewrite
+# those artifacts during checkout. Scripts below deliberately use Linux LF.
+* -text
+*.sh text eol=lf
+*.Dockerfile text eol=lf
+compose.yaml text eol=lf
+Caddyfile text eol=lf

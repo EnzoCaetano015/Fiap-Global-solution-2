@@ -45,3 +45,9 @@ Listagem faz paginação no banco; metadados fornecem filtros e fontes; indicado
 Página Orientation → hook (estado transitório e cancelamento) → mutation controller → POST /recommendations → router/service → engine híbrido TF-IDF/cosseno e evidência positiva por trecho (somente perfis públicos) + repository (contagens por tipo/distrito) → explicações e link ao catálogo. A API distingue ausência de correspondência, múltiplas possibilidades, ausência de unidades e indisponibilidade 503. Need obrigatório de 1–500 caracteres.
 
 O índice público é carregado uma vez por processo; consultas não mudam a matriz/vocabulário e não são armazenadas. Não há integração com LLM, rotas de encaminhamento automático ou migrações SQL. Arquivos de avaliação são cenários sintéticos offline, não requisições de usuários. A navegação para o catálogo transporta apenas filtros validados de tipo/distrito.
+
+## Hospedagem AWS Academy preparada
+
+Uma EC2 Amazon Linux 2023 com o instance profile existente LabInstanceProfile, Docker Compose, Caddy e API em rede interna. Frontend compilado com `/api/v1` na mesma origem; não usa localhost do visitante. SQLite e certificados ficam em EBS criptografado separado. API com um worker e usuário sem privilégios; administração por SSM sem SSH. O security group começa fechado para visitantes.
+
+Template e scripts em [infra](../infra/README.md), sem alteração nos contratos/camadas ou nos patterns gerenciados. Infraestrutura preparada não significa aplicação já publicada. Conta Academy confirmada por STS, template validado remotamente; execução de recursos aguarda revisão do change set.

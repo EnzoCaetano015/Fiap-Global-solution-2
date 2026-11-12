@@ -38,7 +38,10 @@ def fold(value):
 
 def dump(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    # The reviewed snapshots/manifests use CRLF. Generate identical bytes on
+    # Linux and Windows rather than relying on the host's newline conversion.
+    text = json.dumps(value, ensure_ascii=False, indent=2) + '\n'
+    path.write_bytes(text.replace('\n', '\r\n').encode('utf-8'))
 
 
 def digest(path):

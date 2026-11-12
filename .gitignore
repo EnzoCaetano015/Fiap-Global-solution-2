@@ -11,3 +11,7 @@ __pycache__/
 .env.*.local
 playwright-report/
 test-results/
+.runtime/
+.artifacts/
+.infra-venv/
+runtime.env

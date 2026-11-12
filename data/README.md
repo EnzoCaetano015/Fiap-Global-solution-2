@@ -42,3 +42,9 @@ O importador verifica checksum do catálogo, estrutura, contagem, IDs, duplicata
 
 ## Limitações e condições
 Não foram feitas visitas, ligações, validação com cidadãos ou confirmação de capacidade/filas. Uma fonte oficial também pode estar desatualizada. Manter os links e a atribuição à Prefeitura; não foi identificada uma licença específica para estas listas, portanto não atribuir a elas automaticamente a licença FIAP ou do código.
+
+## Reprodução entre Windows e Linux
+
+Os JSON revisados usam bytes UTF-8 com CRLF, incluindo o terminador final; os hashes dos manifestos correspondem exatamente a esses bytes. `collect.py` passa a gravar esse formato explicitamente em todos os sistemas, sem alterar snapshots ou hashes já revisados. `.gitattributes` preserva os arquivos com hash no checkout e usa LF explicitamente para scripts shell.
+
+Ao preparar o próximo commit, reveja a normalização dos arquivos já rastreados: `git add --renormalize .` reaplica os atributos ao índice. Isso é necessário porque o Git anterior armazenava versões LF enquanto os hashes foram calculados sobre a cópia CRLF do Windows. Revise também suas outras alterações antes de adicionar tudo; esta etapa não criou commit nem alterou o índice por conta própria. Não recalcule silenciosamente hashes dos históricos congelados para esconder a diferença.

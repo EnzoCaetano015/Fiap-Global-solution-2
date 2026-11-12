@@ -57,6 +57,8 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 
 ### 🔗 Links do Projeto
 
+- **[Infraestrutura AWS Academy / EC2](infra/README.md)** — Docker Compose, CloudFormation, publicação via SSM, backup e encerramento.
+
 - **[Repositório GitHub privado](https://github.com/EnzoCaetano015/Global-solution-2)** — código, dados salvos e documentação.
 - **[Arquitetura](docs/arquitetura.md)** e **[padrões ArchBase](docs/archbase.md)** — organização das aplicações.
 - **[Contrato da API](docs/api.md)** e **[dicionário de dados](docs/dicionario.md)**.
@@ -81,7 +83,7 @@ React/TypeScript/Vite/Tailwind → controllers TanStack Query → FastAPI Router
 - **Participação na Competição:** [ ] Sim, aceitamos participar / [ ] Não vamos participar. **Decisão pendente do aluno.**
 - Trabalho individual, conforme informado pelo aluno. O enunciado menciona 3–5 integrantes e a plataforma informa mínimo 1; nenhum integrante adicional foi inventado.
 - Repositório privado com convite enviado somente a `fiap-tutoria`. Na última conferência, o aceite estava pendente. [Estado do acesso](docs/github.md).
-- PDF, vídeo, Docker e publicação AWS permanecem para etapas posteriores. Não há mapa funcional ou autenticação nesta versão.
+- PDF e vídeo permanecem para etapas posteriores. Docker e infraestrutura EC2 para AWS Academy estão preparados e validados localmente; a aplicação ainda não foi implantada na AWS. Não há mapa funcional ou autenticação nesta versão.
 - O modelo consulta somente perfis públicos versionados; necessidades são processadas em memória, sem armazenamento, analytics ou envio a provedores externos.
 
 ## 🔧 Como executar o código

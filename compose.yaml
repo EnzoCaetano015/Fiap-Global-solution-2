@@ -1,0 +1,48 @@
+name: perto-de-voce
+services:
+  api:
+    image: perto-api:${RELEASE_TAG:-local}
+    build:
+      context: .
+      dockerfile: infra/docker/api.Dockerfile
+    restart: unless-stopped
+    init: true
+    environment:
+      DATABASE_URL: sqlite:////state/perto_de_voce.db
+      FRONTEND_ORIGIN: ${PUBLIC_ORIGIN:-http://localhost:8080}
+    volumes:
+      - ${STATE_DIR:-./.runtime}/db:/state
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: local
+      options: {max-size: 10m, max-file: "3"}
+  web:
+    image: perto-web:${RELEASE_TAG:-local}
+    build:
+      context: .
+      dockerfile: infra/docker/web.Dockerfile
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    environment:
+      SITE_ADDRESS: ${SITE_ADDRESS:-:80}
+    ports:
+      - ${BIND_ADDRESS:-127.0.0.1}:${HTTP_PORT:-8080}:80
+      - ${BIND_ADDRESS:-127.0.0.1}:${HTTPS_PORT:-8443}:443
+    volumes:
+      - ${STATE_DIR:-./.runtime}/caddy-data:/data
+      - ${STATE_DIR:-./.runtime}/caddy-config:/config
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,noexec,nosuid
+    cap_drop: [ALL]
+    cap_add: [NET_BIND_SERVICE]
+    security_opt: [no-new-privileges:true]
+    logging:
+      driver: local
+      options: {max-size: 10m, max-file: "3"}

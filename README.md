@@ -8,7 +8,7 @@ Catálogo de CRAS, CREAS e Centro POP de São Paulo com busca, indicadores e ori
 - Turma: pendente de informação.
 - Participação no pódio: pendente de decisão.
 - Vídeo e PDF: etapas posteriores; links ainda não disponíveis.
-- Repositório: [EnzoCaetano015/Global-solution-2](https://github.com/EnzoCaetano015/Global-solution-2) — privado. A tutoria será convidada com acesso de leitura; aceite deve ser conferido no GitHub.
+- Repositório: [EnzoCaetano015/Global-solution-2](https://github.com/EnzoCaetano015/Global-solution-2) — privado. Convite enviado somente a `fiap-tutoria`; aceite ainda pendente. O GitHub exige permissão de escrita para colaboradores neste repositório pessoal privado. [Estado do acesso](docs/github.md).
 
 O enunciado menciona 3–5 integrantes e a plataforma informa mínimo 1. Este projeto registra o trabalho individual informado pelo aluno, sem inventar integrantes ou colaboração.
 

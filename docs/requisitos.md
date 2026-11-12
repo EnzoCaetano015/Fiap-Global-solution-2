@@ -13,7 +13,7 @@
 | Colaboração | Enzo Caetano Peracio Rodrigues, trabalho individual | Informar turma; não inventar colaboração |
 | Vídeo até 5 minutos | Não produzido | Demonstrar solução/decisões e fornecer link acessível |
 | PDF único | Documentação em Markdown | Estrutura pedida, identificação, links e código em texto |
-| GitHub privado | Arquivos locais organizados | Criar repo, compartilhar apenas com fiap-tutoria e verificar aceite |
+| GitHub privado | [Repositório privado](https://github.com/EnzoCaetano015/Global-solution-2), código enviado e convite da tutoria emitido | Aguardar e conferir aceite de fiap-tutoria |
 
 ## ODS propostos
 | ODS | Relação | Medição futura |

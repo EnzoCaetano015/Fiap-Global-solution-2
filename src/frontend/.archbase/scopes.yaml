@@ -1,0 +1,128 @@
+schemaVersion: 1
+scopes:
+- schemaVersion: 1
+  scope:
+    path: src/api
+  pattern:
+    id: local/api-infrastructure@1
+    source: local
+    root: patterns/src--api/local--api-infrastructure--1
+  origin:
+    registry: official-embedded
+    id: react-tailwind/api-routes@2648
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/api/controllers
+  pattern:
+    id: react-tailwind/api-controller@7251
+    source: local
+    root: patterns/src--api--controllers/react-tailwind--api-controller--7251
+  origin:
+    registry: official-embedded
+    id: react-tailwind/api-controller@7251
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/api/models
+  pattern:
+    id: react-tailwind/api-model@4380
+    source: local
+    root: patterns/src--api--models/react-tailwind--api-model--4380
+  origin:
+    registry: official-embedded
+    id: react-tailwind/api-model@4380
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/components
+  pattern:
+    id: react-tailwind/component@5463
+    source: local
+    root: patterns/src--components/react-tailwind--component--5463
+  origin:
+    registry: official-embedded
+    id: react-tailwind/component@5463
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/components/ui
+  pattern:
+    id: react-tailwind/ui-primitive@7924
+    source: local
+    root: patterns/src--components--ui/react-tailwind--ui-primitive--7924
+  origin:
+    registry: official-embedded
+    id: react-tailwind/ui-primitive@7924
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/lib
+  pattern:
+    id: react/util@3469
+    source: local
+    root: patterns/src--lib/react--util--3469
+  origin:
+    registry: official-embedded
+    id: react/util@3469
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/lib/hooks
+  pattern:
+    id: react/hook@8534
+    source: local
+    root: patterns/src--lib--hooks/react--hook--8534
+  origin:
+    registry: official-embedded
+    id: react/hook@8534
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/pages
+  pattern:
+    id: react-tailwind/page@6592
+    source: local
+    root: patterns/src--pages/react-tailwind--page--6592
+  origin:
+    registry: official-embedded
+    id: react-tailwind/page@6592
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true
+- schemaVersion: 1
+  scope:
+    path: src/routes
+  pattern:
+    id: react-tailwind/routes@2159
+    source: local
+    root: patterns/src--routes/react-tailwind--routes--2159
+  origin:
+    registry: official-embedded
+    id: react-tailwind/routes@2159
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true

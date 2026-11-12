@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "frozen_on": "2026-11-11",
+  "methodology": "Profiles and parameters frozen before first final evaluation. Synthetic labels require independent human review.",
+  "files": {
+    "data/recommendation/profiles.json": "2612fd513a11189a1350c5aabee52af729b4926e9b3d0dc2d71b742bb278a709",
+    "data/recommendation/development.json": "7ef7b454f427409cac5c7f9320f8f29e6899cd35f1670a8c02fa3851f77e31ed",
+    "src/backend/app/modules/recommendations/engine.py": "da924616daae631ec05add0df458a2a3cd1a285763948b6c1b35090f9c54a820",
+    "src/backend/app/modules/recommendations/profiles.py": "5bafbd977685e13c9042b5d5d4c9f388b099ecf634149c9f3c423c620a15ec85",
+    "src/backend/requirements.lock.txt": "b1db28a218e88d37c216e47e10e36f11abb300e42f7c025d68ee9745b5a11657"
+  }
+}

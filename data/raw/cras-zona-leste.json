@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 271749672865999,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330930",
+    "title": "CRAS — ZONA LESTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CRAS",
+  "region": "ZONA LESTE",
+  "records": [
+    {
+      "name": "CRAS ARICANDUVA",
+      "fields": {
+        "address": "Rua São Constâncio, 457 - Vila Mafra, São Paulo/SP, CEP 03414-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasaricanduvaformosa@prefeitura.sp.gov.br",
+        "phone": "(11) 3246-8300 / 3246-8302"
+      }
+    },
+    {
+      "name": "CRAS ARTHUR ALVIM",
+      "fields": {
+        "address": "Rua Henrique Jacobs, 788 - Vila Santa Tereza, São Paulo/SP, CEP 03566-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasarturalvim@prefeitura.sp.gov.br",
+        "phone": "(11) 2743-2678 / 2217-6151"
+      }
+    },
+    {
+      "name": "CRAS CIDADE LÍDER",
+      "fields": {
+        "address": "Avenida Maria Luiza Americano, 2681- Cidade Líder, São Paulo/SP, CEP 08280-190",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascidadelider@prefeitura.sp.gov.br",
+        "phone": "(11) 2746-0935 / 2746-0899"
+      }
+    },
+    {
+      "name": "CRAS CIDADE TIRADENTES",
+      "fields": {
+        "address": "Rua Ricardo da Costa, nº 100 (Subsolo do CEU Barro Branco) - Cidade Tiradentes - São Paulo / SP - CEP 08473-620",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascidadetiradentes@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9885 / 2363-9884"
+      }
+    },
+    {
+      "name": "CRAS ERMELINO MATARAZZO",
+      "fields": {
+        "address": "Avenida Paranaguá, 1492 - Ermelino Matarazzo, São Paulo/SP, CEP 03806-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasermelinomatarazzo@prefeitura.sp.gov.br",
+        "phone": "(11) 2545-3211 / 2545-2866 / 2363-9735 / 2545-3506"
+      }
+    },
+    {
+      "name": "CRAS GUAIANASES",
+      "fields": {
+        "address": "Rua Clarinia, 19 - Guaianases, São Paulo/SP, CEP 08460-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasguaianases@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9594 / 2363-9593"
+      }
+    },
+    {
+      "name": "CRAS IGUATEMI",
+      "fields": {
+        "address": "Rua Jorge Barros, 88/92 - Jardim Roseli, São Paulo/SP, CEP 08380-051",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasiguatemi@prefeitura.sp.gov.br",
+        "phone": "(11) 2734-5568 / 2734-5614"
+      }
+    },
+    {
+      "name": "CRAS ITAIM PAULISTA",
+      "fields": {
+        "address": "Rua Dom João Nery, 58 - Itaim Paulista, São Paulo/SP, CEP 08151-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasitaimpaulista@prefeitura.sp.gov.br",
+        "phone": "(11) 2156-3094"
+      }
+    },
+    {
+      "name": "CRAS ITAIM PAULISTA II",
+      "fields": {
+        "address": "Rua Daniel Muller, 347 - Itaim Paulista, São Paulo/SP, CEP 08141290",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasitaimpaulista2@prefeitura.sp.gov.br",
+        "phone": "(11) 2025-0001"
+      }
+    },
+    {
+      "name": "CRAS ITAQUERA",
+      "fields": {
+        "address": "Rua Fontoura Xavier, 695 - Itaquera, São Paulo/SP, CEP 08295-300",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasitaquera@prefeitura.sp.gov.br",
+        "phone": "(11) 2056-4412 / 2588-8393"
+      }
+    },
+    {
+      "name": "CRAS LAJEADO",
+      "fields": {
+        "address": "Rua Cruz do Espírito Santo, 1142 - Lajeado, São Paulo/SP, CEP 08440-870",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craslageado@prefeitura.sp.gov.br",
+        "phone": "(11) 2552-8590 / 2552-8541"
+      }
+    },
+    {
+      "name": "CRAS MOOCA",
+      "fields": {
+        "address": "Rua Henrique Sertório, 175 - Tatuapé, São Paulo/SP, CEP 03066-065",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasmooca@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4539 / 2383-4541"
+      }
+    },
+    {
+      "name": "CRAS PENHA",
+      "fields": {
+        "address": "Rua Henrique Jacobs, 788 - Vila Santa Tereza, São Paulo/SP, CEP 03566-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craspenha@prefeitura.sp.gov.br",
+        "phone": "(11) 2641-4536 / 2082-0858"
+      }
+    },
+    {
+      "name": "CRAS SAPOPEMBA",
+      "fields": {
+        "address": "Rua Benedito Jacinto Mendes, 54 - Jardim Grimaldi, São Paulo/SP, CEP 03922-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassapopemba@prefeitura.sp.gov.br",
+        "phone": "(11) 2143-1043 / 2143-4213 / 2143-1853"
+      }
+    },
+    {
+      "name": "CRAS SÃO MATEUS",
+      "fields": {
+        "address": "Rua Elísio Ferreira, 519 - São Mateus, São Paulo/SP, CEP 03964-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassaomateus@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9560"
+      }
+    },
+    {
+      "name": "CRAS SÃO MIGUEL PAULISTA",
+      "fields": {
+        "address": "Rua Dr. José Guilherme Eiras, 182 - São Miguel Paulista, São Paulo/SP, CEP 08010-220",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassaomiguelpaulista@prefeitura.sp.gov.br",
+        "phone": "(11) 2058-1219"
+      }
+    },
+    {
+      "name": "CRAS VILA CURUÇÁ",
+      "fields": {
+        "address": "Avenida Coca, 341- Vila Curuçá, São Paulo/SP, CEP 02209-001",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilacuruca@prefeitura.sp.gov.br",
+        "phone": "(11) 2035-4097 / 2035-5133"
+      }
+    },
+    {
+      "name": "CRAS VILA PRUDENTE",
+      "fields": {
+        "address": "Avenida Paes de Barros, 3349- Vila Prudente, São Paulo/SP, CEP 03115-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilaprudente@prefeitura.sp.gov.br",
+        "phone": "(11) 4571-0806"
+      }
+    }
+  ]
+}

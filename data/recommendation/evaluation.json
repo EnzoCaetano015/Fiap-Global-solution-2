@@ -1,0 +1,272 @@
+{
+  "synthetic": true,
+  "version": "2.0.0",
+  "note": "New technical cases authored after freezing V2; no study with people.",
+  "cases": [
+    {
+      "id": "v2-01",
+      "need": "Desejo fazer inscrição no Cadastro Único",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-02",
+      "need": "Onde posso pedir orientação sobre Bolsa Família?",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-03",
+      "need": "Nossa família vive em pobreza",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-04",
+      "need": "Busco atividades de convivência para minha família",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-05",
+      "need": "Como solicitar acompanhamento familiar?",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-06",
+      "need": "Não recebo Bolsa Família atualmente",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-07",
+      "need": "Não sei como regularizar meu cadastro",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-08",
+      "need": "Minha renda familiar é baixa",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-09",
+      "need": "Procuro orientação sobre proteção básica",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-10",
+      "need": "Não possuo renda",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-11",
+      "need": "Meu companheiro pratica violência psicológica",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-12",
+      "need": "Há uma criança em trabalho infantil",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-13",
+      "need": "Preciso denunciar exploração sexual",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-14",
+      "need": "Vivenciei discriminação e preciso de orientação",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-15",
+      "need": "Existe negligência com um idoso da família",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-16",
+      "need": "Preciso de apoio por violação de direitos",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-17",
+      "need": "Busco acompanhamento especializado",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-18",
+      "need": "Preciso cumprir medida socioeducativa",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-19",
+      "need": "Estou vivendo na rua há semanas",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-20",
+      "need": "Durmo na rua atualmente",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-21",
+      "need": "Não possuo moradia",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-22",
+      "need": "Busco um Centro POP para orientação",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-23",
+      "need": "Sou uma pessoa em situação de rua",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-24",
+      "need": "Estou sem teto desde ontem",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-25",
+      "need": "Quero Cadastro Único e apoio por violência psicológica",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-26",
+      "need": "Estou sem moradia e preciso de cadastro único",
+      "expected_types": [
+        "CRAS",
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-27",
+      "need": "Vivo na rua e sofri violência física",
+      "expected_types": [
+        "CENTRO_POP",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "v2-28",
+      "need": "Preciso de CRAS, CREAS e Centro POP",
+      "expected_types": [
+        "CRAS",
+        "CREAS",
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-29",
+      "need": "Não quero o CRAS; preciso do Centro POP",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "v2-30",
+      "need": "Não sofro violência, mas preciso do Bolsa Família",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "v2-31",
+      "need": "Quero trocar o teto solar do carro",
+      "expected_types": []
+    },
+    {
+      "id": "v2-32",
+      "need": "Qual aplicação de renda fixa devo escolher?",
+      "expected_types": []
+    },
+    {
+      "id": "v2-33",
+      "need": "A rua da escola está esburacada",
+      "expected_types": []
+    },
+    {
+      "id": "v2-34",
+      "need": "Não desejo atendimento do CREAS",
+      "expected_types": []
+    },
+    {
+      "id": "v2-35",
+      "need": "Jamais pedi CRAS nem CREAS",
+      "expected_types": []
+    },
+    {
+      "id": "v2-36",
+      "need": "Quero um cadastro de produto no mercado",
+      "expected_types": []
+    },
+    {
+      "id": "v2-37",
+      "need": "Onde encontro um dentista?",
+      "expected_types": []
+    },
+    {
+      "id": "v2-38",
+      "need": "Como renovar um passaporte?",
+      "expected_types": []
+    },
+    {
+      "id": "v2-39",
+      "need": "Não estou sem moradia",
+      "expected_types": []
+    },
+    {
+      "id": "v2-40",
+      "need": "Minha família não precisa de cadastro único",
+      "expected_types": []
+    }
+  ]
+}

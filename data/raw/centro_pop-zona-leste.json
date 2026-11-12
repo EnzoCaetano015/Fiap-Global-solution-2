@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 177432617979406,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331300",
+    "title": "CENTRO POP — ZONA LESTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CENTRO_POP",
+  "region": "ZONA LESTE",
+  "records": [
+    {
+      "name": "Centro POP MOOCA",
+      "fields": {
+        "address": "Rua Coronel Luiz Americano, 107 – Vila Azevedo, São Paulo/SP, CEP 03308-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspopmooca@prefeitura.sp.gov.br",
+        "phone": "(11) 2091-0016"
+      }
+    }
+  ]
+}

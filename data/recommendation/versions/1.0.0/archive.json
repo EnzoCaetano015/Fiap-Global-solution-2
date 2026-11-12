@@ -1,0 +1,16 @@
+{
+  "version": "1.0.0",
+  "note": "Immutable historical artifacts; original results retained, not a new blind test.",
+  "files": {
+    "data/recommendation/profiles.json": "2612fd513a11189a1350c5aabee52af729b4926e9b3d0dc2d71b742bb278a709",
+    "data/recommendation/development.json": "7ef7b454f427409cac5c7f9320f8f29e6899cd35f1670a8c02fa3851f77e31ed",
+    "src/backend/app/modules/recommendations/engine.py": "da924616daae631ec05add0df458a2a3cd1a285763948b6c1b35090f9c54a820",
+    "src/backend/app/modules/recommendations/profiles.py": "5bafbd977685e13c9042b5d5d4c9f388b099ecf634149c9f3c423c620a15ec85",
+    "src/backend/requirements.lock.txt": "b1db28a218e88d37c216e47e10e36f11abb300e42f7c025d68ee9745b5a11657",
+    "data/recommendation/evaluation.json": "0950bc3899d03cef1432610f48ce8ae4d14eacf8c8b8bc180d69519788c558d5",
+    "data/recommendation/frozen.json": "5ced6412479da028260e13b33163331167811759aab2df337d030cd8e56925cb",
+    "src/backend/app/modules/recommendations/evaluate.py": "bd8ebcf3b21730976d8869e7af8939e5e6c1958096963a98bdc2ce6623dfc85f",
+    "docs/evaluation/recommendation.json": "ffec8a12d00438fb27a22120433082008d6ada8138445b5576ca2ad62108178d",
+    "docs/evaluation/recommendation.md": "813de23133a5a9746ae9356d5d745fa26a1f1f938251e6596398c0ad50a4a0bd"
+  }
+}

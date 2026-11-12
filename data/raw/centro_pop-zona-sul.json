@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 153593028928150,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331301",
+    "title": "CENTRO POP — ZONA SUL",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CENTRO_POP",
+  "region": "ZONA SUL",
+  "records": [
+    {
+      "name": "Centro POP SANTO AMARO",
+      "fields": {
+        "address": "Rua Promotor Gabriel Nettuzzi Peres, 81 – Santo Amaro, São Paulo/SP, CEP 04743-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "centropopsantoamaro@prefeitura.sp.gov.br",
+        "phone": "(11) 5521-3103"
+      }
+    }
+  ]
+}

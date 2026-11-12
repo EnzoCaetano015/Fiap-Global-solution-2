@@ -1,0 +1,16 @@
+schemaVersion: 1
+scopes:
+- schemaVersion: 1
+  scope:
+    path: app/modules
+  pattern:
+    id: local/backend-module@1
+    source: local
+    root: patterns/app--modules/local--backend-module--1
+  origin:
+    registry: official-embedded
+    id: python/router@2784
+    version: 1.0.1
+  behavior:
+    nearestScopeWins: true
+    allowLocalCustomization: true

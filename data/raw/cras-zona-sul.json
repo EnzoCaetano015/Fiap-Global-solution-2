@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 185914798496210,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330929",
+    "title": "CRAS — ZONA SUL",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CRAS",
+  "region": "ZONA SUL",
+  "records": [
+    {
+      "name": "CRAS CAMPO LIMPO",
+      "fields": {
+        "address": "Estrada de Campo Limpo, 3420 - Jardim Pirajussara, São Paulo/SP, CEP 05786-040",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascampolimpo@prefeitura.sp.gov.br",
+        "phone": "(11) 5841-4776"
+      }
+    },
+    {
+      "name": "CRAS CAPÃO REDONDO",
+      "fields": {
+        "address": "Rua Roberto Sampaio, 233 - Jardim Germânia, São Paulo/Sp, CEP 05848-150",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascapaoredondo@prefeitura.sp.gov.br",
+        "phone": "(11) 5510-0108 / 5510-0478"
+      }
+    },
+    {
+      "name": "CRAS CAPELA DO SOCORRO",
+      "fields": {
+        "address": "Avenida Interlagos, 5980 - Interlagos, São Paulo/SP, CEP 04777-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascapeladosocorro@prefeitura.sp.gov.br",
+        "phone": "(11) 5666-3740"
+      }
+    },
+    {
+      "name": "CRAS CIDADE ADEMAR",
+      "fields": {
+        "address": "Avenida Cupecê, 2278 - Cidade Ademar, São Paulo/SP, CEP 04366-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascidadeademar@prefeitura.sp.gov.br",
+        "phone": "(11) 2313-5357"
+      }
+    },
+    {
+      "name": "CRAS CIDADE ADEMAR II",
+      "fields": {
+        "address": "Avenida Cupecê, 5699 - Cidade Ademar, São Paulo/SP, CEP 04365-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascidadeademar2@prefeitura.sp.gov.br",
+        "phone": "(11) 5622-4053 / 5622-4871"
+      }
+    },
+    {
+      "name": "CRAS GRAJAÚ",
+      "fields": {
+        "address": "Rua Ezequiel Lopes Cardoso, 333 - São Paulo/SP, CEP 04843-610",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasgrajau@prefeitura.sp.gov.br",
+        "phone": "(11) 5924-5718 / 5924-3015"
+      }
+    },
+    {
+      "name": "CRAS IPIRANGA",
+      "fields": {
+        "address": "Rua Taquarichim, 290 ,Vila Vera - Sacomã, São Paulo/SP, CEP 04296-100",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasipiranga@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4505 / 2383-4519"
+      }
+    },
+    {
+      "name": "CRAS JABAQUARA",
+      "fields": {
+        "address": "Rua dos Jornalistas, 48, Cidade Vargas- Jabaquara, São Paulo/SP, CEP 04318-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasjabaquara@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4738 / 5016-1597"
+      }
+    },
+    {
+      "name": "CRAS JARDIM ÂNGELA",
+      "fields": {
+        "address": "Rua Luiz Baldinato, 150 - Jardim São Luís, São Paulo/SP, CEP 05822015",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasjardimangela@prefeitura.sp.gov.br",
+        "phone": "(11) 5833-4012"
+      }
+    },
+    {
+      "name": "CRAS M'BOI MIRIM",
+      "fields": {
+        "address": "Avenida Inácio Dias da Silva, rua Antônio Arenso, 55 - Jardim Santa Edwiges, São Paulo/SP, CEP 04913-150",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasmboimirim@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9688"
+      }
+    },
+    {
+      "name": "CRAS MARSILAC",
+      "fields": {
+        "address": "Rua Henrique Silva, 68 - Marsilac, São Paulo/SP, CEP 04891-400",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasmarsilac@prefeitura.sp.gov.br",
+        "phone": "(11) 5975-2816 / 5975-2757"
+      }
+    },
+    {
+      "name": "CRAS PARELHEIROS",
+      "fields": {
+        "address": "Rua Pedro Klein do Nascimento, 100 - Parelheiros, São Paulo/SP, CEP 04890-360",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasparelheiros@prefeitura.sp.gov.br",
+        "phone": "(11) 5920-4162 / 5920-4163"
+      }
+    },
+    {
+      "name": "CRAS PEDREIRA",
+      "fields": {
+        "address": "Estrada do Alvarenga, 3657- Pedreira, São Paulo/SP, CEP 04474-340",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craspedreira@prefeitura.sp.gov.br",
+        "phone": "(11) 5673-2425"
+      }
+    },
+    {
+      "name": "CRAS SANTO AMARO",
+      "fields": {
+        "address": "Rua Padre José de Anchieta, 802 - Santo Amaro, São Paulo/SP, CEP 04742-001",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassantoamaro@prefeitura.sp.gov.br",
+        "phone": "(11) 5524-4000 / 5524-6584"
+      }
+    },
+    {
+      "name": "CRAS SÃO LUÍS",
+      "fields": {
+        "address": "Rua José Manoel Camisa Nova, 100 - Jardim São Luís, São Paulo/SP, CEP 05822015",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassaoluis@prefeitura.sp.gov.br",
+        "phone": "(11) 5513-0459 / 5819-4941"
+      }
+    },
+    {
+      "name": "CRAS VILA ANDRADE",
+      "fields": {
+        "address": "Rua General João Pereira de Oliveira, 26 - Jardim Morumbi, São Paulo/SP, CEP 05656-050",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilaandrade@prefeitura.sp.gov.br",
+        "phone": "(11) 3742-3850"
+      }
+    },
+    {
+      "name": "CRAS VILA MARIANA",
+      "fields": {
+        "address": "Rua Artur Almeida, 154 - Vila Mariana, São Paulo/SP, CEP 04011-080",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilamariana@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9520"
+      }
+    }
+  ]
+}

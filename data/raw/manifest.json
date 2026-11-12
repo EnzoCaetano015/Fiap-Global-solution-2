@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "collected_on": "2026-11-11",
+  "snapshot_kind": "institutional-field-extract; not the full original HTML",
+  "notes": "Hashes response_sha256 referem-se ao HTML recebido em memória e não retido. sha256 refere-se ao recorte salvo.",
+  "sources": [
+    {
+      "path": "raw/cras-centro.json",
+      "sha256": "48665cd225307a74b436ce3775d91c4f612f4001802b803c130bfa052df77d51",
+      "response_sha256": "a629808745be8e2cc8d5804008316d0881529fca5a6cdea9fed5a291864c6168",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/1906",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330925",
+      "records": 1
+    },
+    {
+      "path": "raw/cras-zona-leste.json",
+      "sha256": "751a3944b2132e917202d00a684faea2afc26c075de232c2b81e8c1b49a3f263",
+      "response_sha256": "b3291126c9a5396a6bbd2271f6a82f17c84511327e157529095a91079bf98d97",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/1906",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330930",
+      "records": 18
+    },
+    {
+      "path": "raw/cras-zona-norte.json",
+      "sha256": "584876dccf8d176917b91fbab315d0c5557ab30acd167aee22d9eea88e1361e0",
+      "response_sha256": "427533863afd48b3f44808700231fa66152fb7707f2c19a5f5edc718e95b2857",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/1906",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330928",
+      "records": 15
+    },
+    {
+      "path": "raw/cras-zona-oeste.json",
+      "sha256": "5f20247ac00f0acc0b390d191cb5278426bf0f586bcb03ca4760e519f424c62f",
+      "response_sha256": "cc4dc27377c05411b2e6048cd3a9fd142090b04ff938c6da7b2eef9cf306c234",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/1906",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330931",
+      "records": 3
+    },
+    {
+      "path": "raw/cras-zona-sul.json",
+      "sha256": "571b493a665d9a0e989cf2abb02d1d2776782249a49dab06932a30c678885906",
+      "response_sha256": "16ac7e5a4763e20c3677592db6f45439c9268f05a89a16e94ad1811d7cc994ab",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/1906",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330929",
+      "records": 17
+    },
+    {
+      "path": "raw/creas-centro.json",
+      "sha256": "ca5597e56d61b8b86bb0769d75852d5106ead01c51b0c0603e8008d83b912967",
+      "response_sha256": "ea859956bbb9d9666d4e9e79372e16082d6d001267cdc20056f44540cb9eea38",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/2003",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330933",
+      "records": 1
+    },
+    {
+      "path": "raw/creas-zona-leste.json",
+      "sha256": "6f622dbc9847262924fcb81e9109939a56ccdcd6ceb0137c78b3c69e7e34a6ae",
+      "response_sha256": "2d399089de7dff576a35d7edb7585bed180395f29da4603bd49fee6d379d0b3c",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/2003",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330936",
+      "records": 12
+    },
+    {
+      "path": "raw/creas-zona-norte.json",
+      "sha256": "a8540ac2d3235a262f52d891c3e3b80baf7ff35348ddd0aa78b8fbbe12f7dbd2",
+      "response_sha256": "f932f87ee4a9cda698339f3e50d4a0b22ab3d672bf05197f73376664cec3456f",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/2003",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330934",
+      "records": 7
+    },
+    {
+      "path": "raw/creas-zona-oeste.json",
+      "sha256": "77a65aad79d00654254f6c3494bdaf166dc19b12f6e007777ad739e1a0b02ffd",
+      "response_sha256": "db4f9220772b9ee590468ad78800966b0ae9fe88500d708793c66eeeff6f28c5",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/2003",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330937",
+      "records": 3
+    },
+    {
+      "path": "raw/creas-zona-sul.json",
+      "sha256": "e8f2ed34b6b3f9c743773d20199253087dc3434baa83a4b043642da930f95312",
+      "response_sha256": "5bb73460f2287e8ca66273f335f992a234641625fa7740d72f08ba4970cafc19",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/2003",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330935",
+      "records": 9
+    },
+    {
+      "path": "raw/centro_pop-centro.json",
+      "sha256": "1e4904dee417e11fc8d042dd6f6ff660f35b4cf5af95b046cd46cf4cf4c458b8",
+      "response_sha256": "2406d47da9f60bb3167902f5c1c5ebe200c8acd0c2560cc7709eb28a5a339794",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/161192",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331298",
+      "records": 2
+    },
+    {
+      "path": "raw/centro_pop-zona-leste.json",
+      "sha256": "beffda180fba12a4f04debc6b3a32b3be129dc153bd21ddd171d7cbc3817c274",
+      "response_sha256": "a988d22528534784ed73762ba9192ee870ed04c91eae60fbcdf04f75b3133986",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/161192",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331300",
+      "records": 1
+    },
+    {
+      "path": "raw/centro_pop-zona-norte.json",
+      "sha256": "03d9faa2d2cb9102ba55d5d5c32a510c66b9d9fb2404c62084d4833b641abc10",
+      "response_sha256": "bcdc259384b135519c211fd0108fbad567acd84e3ca105f5cd6ec728e2a09c5c",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/161192",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331299",
+      "records": 2
+    },
+    {
+      "path": "raw/centro_pop-zona-sul.json",
+      "sha256": "a555fabd1cbad6964bd9dc175979efae95c549b6fe151c9b2c258204d750daa2",
+      "response_sha256": "7a947a1a2099a63837e2a942981f7390edf879a394d0455295d862681ef682ed",
+      "parent_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/161192",
+      "source_url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331301",
+      "records": 1
+    }
+  ]
+}

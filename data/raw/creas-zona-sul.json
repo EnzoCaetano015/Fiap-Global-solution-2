@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 119068659214974,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330935",
+    "title": "CREAS — ZONA SUL",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CREAS",
+  "region": "ZONA SUL",
+  "records": [
+    {
+      "name": "CREAS Campo Limpo",
+      "fields": {
+        "address": "Rua Landolfo de Andrade, 200, Fazenda Morumbi- Campo Limpo, São Paulo/SP, CEP 05656-050",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creascampolimpo@prefeitura.sp.gov.br",
+        "phone": "(11)5512-1531"
+      }
+    },
+    {
+      "name": "CREAS Capela do Socorro",
+      "fields": {
+        "address": "Av. Senador Teotônio Vilela, 2394, Cidade Dutra- Capela do Socorro, São Paulo/SP, CEP 04801-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creascapeladosocorro@prefeitura.sp.gov.br",
+        "phone": "(11) 5666-8940 / 5666-8494"
+      }
+    },
+    {
+      "name": "CREAS Cidade Ademar",
+      "fields": {
+        "address": "R. Ranulfo Prata, 289 - Jardim Itacolomi São Paulo - SP, 04385-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creascidadeademar@prefeitura.sp.gov.br",
+        "phone": "(11) 5677-0341 / 5562-2874"
+      }
+    },
+    {
+      "name": "CREAS Ipiranga",
+      "fields": {
+        "address": "Rua Taquarichim, 290, Sacomã- Ipiranga, São Paulo/SP, CEP 04296-100",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasipiranga@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4517 / 2383-4520"
+      }
+    },
+    {
+      "name": "CREAS Jabaquara",
+      "fields": {
+        "address": "Rua dos Jornalistas, 48 - Jabaquara, São Paulo - SP, 04318-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasjabaquara@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4732 / 2383-4730"
+      }
+    },
+    {
+      "name": "CREAS M´Boi Mirim",
+      "fields": {
+        "address": "Rua Manuel Vieira Sarmento, 26, Jardim São Luís- M’ Boi Mirim, São Paulo/SP, CEP 05831-150",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasmboimirim@prefeitura.sp.gov.br",
+        "phone": "(11) 5891-3632 / 5891-3483"
+      }
+    },
+    {
+      "name": "CREAS Parelheiros",
+      "fields": {
+        "address": "Rua Pedro Klein do Nascimento, 100, Jardim Roschel - Parelheiros, São Paulo/SP, CEP 04890-040",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasparelheiros@prefeitura.sp.gov.br",
+        "phone": "(11) 3129 - 9235"
+      }
+    },
+    {
+      "name": "CREAS Santo Amaro",
+      "fields": {
+        "address": "Rua Padre José de Anchieta, 802 - Santo Amaro, São Paulo/SP,CEP 04742-001",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creassantoamaro@prefeitura.sp.gov.br",
+        "phone": "(11) 5524-1305 / 3411-3205"
+      }
+    },
+    {
+      "name": "CREAS Vila Mariana",
+      "fields": {
+        "address": "Rua Eça de Queiroz, 615 - Vila Mariana, São Paulo - SP, CEP 04011-033",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasvilamariana@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9510"
+      }
+    }
+  ]
+}

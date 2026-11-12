@@ -1,0 +1,75 @@
+{
+  "synthetic": true,
+  "purpose": "Exemplos de desenvolvimento; não pertencem à avaliação final.",
+  "cases": [
+    {
+      "id": "dev-01",
+      "need": "Preciso atualizar meu cadastro unico",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "dev-02",
+      "need": "Como faço meu cadunico",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "dev-03",
+      "need": "Estou sofrendo violencia fisica",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "dev-04",
+      "need": "Preciso de apoio sobre trabalho infantil",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "dev-05",
+      "need": "Estou sem teto",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "dev-06",
+      "need": "Cadastro unico e negligencia abandono",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "dev-07",
+      "need": "Como renovar minha carteira de motorista",
+      "expected_types": []
+    },
+    {
+      "id": "dev-08",
+      "need": "Preciso de ajuda",
+      "expected_types": []
+    },
+    {
+      "id": "dev-09",
+      "need": "Quero orientação no CRAS e no CREAS",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "dev-10",
+      "need": "cadastro unico violencia fisica creas",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+schemaVersion: 1
+id: local/backend-module@1
+name: Perto de Voce FastAPI module
+description: Composes the four official Python layer patterns for colocated feature modules using SQLAlchemy and SQLite.
+type: pattern-bundle
+version: 1.0.0
+structure:
+  root: "{{Name}}"
+  files:
+  - format: markdown-code
+    source: router.py.md
+    destination: "{{Name}}/router.py"
+    required: true
+  - format: markdown-code
+    source: schemas.py.md
+    destination: "{{Name}}/schemas.py"
+    required: true
+  - format: markdown-code
+    source: service.py.md
+    destination: "{{Name}}/service.py"
+    required: false
+  - format: markdown-code
+    source: repository.py.md
+    destination: "{{Name}}/repository.py"
+    required: false
+  - format: markdown-code
+    source: models.py.md
+    destination: "{{Name}}/models.py"
+    required: false
+allowedChanges:
+  - identifiers
+  - imports
+  - contracts
+  - application-logic
+  - parameterized-queries
+  - optional-layers
+preserve:
+  - transport-only-router
+  - router-service-repository-direction
+  - sql-free-service
+  - persistence-independent-schemas
+  - constructor-injection
+  - dependency-factories
+  - parameterized-persistence
+  - managed-sessions
+  - sqlite-poc-compatibility
+metadata:
+  framework: fastapi
+  persistence: sqlalchemy-sqlite
+  composition: python/router@2784, python/service@7315, python/repository@8462, python/schemas@3950
+  examples: Project catalog snapshots; adapt identifiers and omit layers without responsibilities.

@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "frozen_on": "2026-11-11",
+  "methodology": "Model frozen before authoring and running V2 synthetic evaluation. V1 cases are known regression examples.",
+  "files": {
+    "data/recommendation/profiles.json": "8430eb08b9d20770f52c2f7749f26970186ba92d4c3acce493f92b025d173df2",
+    "data/recommendation/development.json": "7ef7b454f427409cac5c7f9320f8f29e6899cd35f1670a8c02fa3851f77e31ed",
+    "src/backend/app/modules/recommendations/engine.py": "d0ec5cb230555908388f6e131fabc4b9d4161c01fd33f7232e5094eca18bdc6c",
+    "src/backend/app/modules/recommendations/profiles.py": "c578e82f4ee19b9a52f85c3b69a0fe388e2805b78cdff44c9ddc1d5bb9df4879",
+    "src/backend/requirements.lock.txt": "b1db28a218e88d37c216e47e10e36f11abb300e42f7c025d68ee9745b5a11657",
+    "src/backend/app/modules/recommendations/evidence.py": "e141e1bf6da9dd1316caf5fa9d1ffc806416c132225203058e7b41da0af65b8d"
+  }
+}

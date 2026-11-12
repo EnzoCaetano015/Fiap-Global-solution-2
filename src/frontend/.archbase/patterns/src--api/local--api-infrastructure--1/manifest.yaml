@@ -1,0 +1,36 @@
+schemaVersion: 1
+id: local/api-infrastructure@1
+name: Perto de Voce API infrastructure
+description: Central endpoint catalog with configured Axios transport and shared TanStack Query client.
+type: pattern-bundle
+version: 1.0.0
+structure:
+  root: "{{Name}}"
+  files:
+  - format: markdown-code
+    source: routes.ts.md
+    destination: "{{Name}}/routes.ts"
+    required: true
+  - format: markdown-code
+    source: http.ts.md
+    destination: "{{Name}}/http.ts"
+    required: true
+  - format: markdown-code
+    source: queryClient.ts.md
+    destination: "{{Name}}/queryClient.ts"
+    required: false
+allowedChanges:
+  - endpoint-groups
+  - endpoint-paths
+  - client-configuration
+  - query-defaults
+preserve:
+  - centralized-immutable-endpoints
+  - configured-http-client
+  - normalized-transport-errors
+  - timeout-and-cancellation
+  - no-sensitive-content-logging
+  - controller-and-model-subscope-precedence
+metadata:
+  framework: react-tailwind
+  composition: react-tailwind/api-routes@2648 plus project HTTP and query-client snapshots

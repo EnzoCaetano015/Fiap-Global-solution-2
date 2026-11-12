@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 10074426940679,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330937",
+    "title": "CREAS — ZONA OESTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CREAS",
+  "region": "ZONA OESTE",
+  "records": [
+    {
+      "name": "CREAS Butantã",
+      "fields": {
+        "address": "Avenida Ministro Laudo Ferreira de Camargo, 230, Vila Sônia- Butantã, São Paulo/SP, CEP 05537001",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasbutanta@prefeitura.sp.gov.br",
+        "phone": "(11) 3743-2734"
+      }
+    },
+    {
+      "name": "CREAS Lapa",
+      "fields": {
+        "address": "Rua Tito, 104, Vila Romana- Lapa, São Paulo/SP, CEP 05051-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaslapa@prefeitura.sp.gov.br",
+        "phone": "(11) 3672-5994"
+      }
+    },
+    {
+      "name": "CREAS Pinheiros",
+      "fields": {
+        "address": "Rua Mourato Coelho, 104/106 - Pinheiros, São Paulo/SP, CEP 05417-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspinheiros@prefeitura.sp.gov.br",
+        "phone": "(11) 2821-4970"
+      }
+    }
+  ]
+}

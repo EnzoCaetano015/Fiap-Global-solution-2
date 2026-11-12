@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 244620963745133,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331298",
+    "title": "CENTRO POP — CENTRO",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CENTRO_POP",
+  "region": "CENTRO",
+  "records": [
+    {
+      "name": "Centro POP Bela Vista",
+      "fields": {
+        "address": "Rua Jandaia, 30 – Bela Vista, São Paulo/SP, CEP 01316-100",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspopbelavista@prefeitura.sp.gov.br",
+        "phone": "(11) 3104-0423"
+      }
+    },
+    {
+      "name": "Centro POP Santa Cecília",
+      "fields": {
+        "address": "Rua Norma Pieruccini Giannotti, 206 – Barra Funda, São Paulo/SP, CEP 01133-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspopsantacecilia@prefeitura.sp.gov.br",
+        "phone": "(11) 3331-7353 / 3221-6395 /3225-0069"
+      }
+    }
+  ]
+}

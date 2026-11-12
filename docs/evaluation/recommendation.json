@@ -1,0 +1,776 @@
+{
+  "profile_version": "2.0.0",
+  "synthetic": true,
+  "review_status": "Avaliação técnica automatizada para trabalho acadêmico individual, com casos sintéticos preparados pelo agente. Sem estudo com cidadãos ou profissionais.",
+  "frozen_files": {
+    "data/recommendation/profiles.json": "8430eb08b9d20770f52c2f7749f26970186ba92d4c3acce493f92b025d173df2",
+    "data/recommendation/development.json": "7ef7b454f427409cac5c7f9320f8f29e6899cd35f1670a8c02fa3851f77e31ed",
+    "src/backend/app/modules/recommendations/engine.py": "d0ec5cb230555908388f6e131fabc4b9d4161c01fd33f7232e5094eca18bdc6c",
+    "src/backend/app/modules/recommendations/profiles.py": "c578e82f4ee19b9a52f85c3b69a0fe388e2805b78cdff44c9ddc1d5bb9df4879",
+    "src/backend/requirements.lock.txt": "b1db28a218e88d37c216e47e10e36f11abb300e42f7c025d68ee9745b5a11657",
+    "src/backend/app/modules/recommendations/evidence.py": "e141e1bf6da9dd1316caf5fa9d1ffc806416c132225203058e7b41da0af65b8d"
+  },
+  "evaluation_sha256": "d8691e271044900c0f5144c4bd5b03a4666c8893929f6070d377f2e256d2aace",
+  "parameters": {
+    "minimum_similarity": 0.08,
+    "selection": "all_independently_supported_types",
+    "method": "hybrid-evidence-tfidf-clauses"
+  },
+  "model": {
+    "case_count": 40,
+    "single_label_case_count": 26,
+    "out_of_scope_case_count": 10,
+    "multiple_label_case_count": 4,
+    "single_label_top1_accuracy": 1.0,
+    "coverage": 0.75,
+    "out_of_scope_detection": 1.0,
+    "multiple_label_exact_match": 1.0,
+    "exact_match_rate": 1.0
+  },
+  "baseline": {
+    "case_count": 40,
+    "single_label_case_count": 26,
+    "out_of_scope_case_count": 10,
+    "multiple_label_case_count": 4,
+    "single_label_top1_accuracy": 0.769231,
+    "coverage": 0.725,
+    "out_of_scope_detection": 0.5,
+    "multiple_label_exact_match": 0.5,
+    "exact_match_rate": 0.65
+  },
+  "regression": {
+    "case_count": 32,
+    "single_label_case_count": 18,
+    "out_of_scope_case_count": 10,
+    "multiple_label_case_count": 4,
+    "single_label_top1_accuracy": 1.0,
+    "coverage": 0.6875,
+    "out_of_scope_detection": 1.0,
+    "multiple_label_exact_match": 1.0,
+    "exact_match_rate": 1.0,
+    "status": "Known regression cases from V1; used in development, not held out.",
+    "failures": []
+  },
+  "failures": [],
+  "limitations": [
+    "Apenas três perfis editoriais, não 92 exemplos independentes.",
+    "Casos sintéticos do mesmo autor não demonstram generalização.",
+    "Correspondência lexical não compreende negação, contexto ou ironia com confiabilidade.",
+    "Não mede elegibilidade, atendimento, vagas, distância ou impacto social."
+  ],
+  "cases": [
+    {
+      "id": "v2-01",
+      "need": "Desejo fazer inscrição no Cadastro Único",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.3234315,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-02",
+      "need": "Onde posso pedir orientação sobre Bolsa Família?",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.24954001,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-03",
+      "need": "Nossa família vive em pobreza",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.20374857,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-04",
+      "need": "Busco atividades de convivência para minha família",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.12021318,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-05",
+      "need": "Como solicitar acompanhamento familiar?",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.26525619,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-06",
+      "need": "Não recebo Bolsa Família atualmente",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.24954001,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-07",
+      "need": "Não sei como regularizar meu cadastro",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CRAS": 0.21548746,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-08",
+      "need": "Minha renda familiar é baixa",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.26945948,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-09",
+      "need": "Procuro orientação sobre proteção básica",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.28674257,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-10",
+      "need": "Não possuo renda",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.21548746,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-11",
+      "need": "Meu companheiro pratica violência psicológica",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.30139284,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-12",
+      "need": "Há uma criança em trabalho infantil",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.24779767,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-13",
+      "need": "Preciso denunciar exploração sexual",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.24779767,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-14",
+      "need": "Vivenciei discriminação e preciso de orientação",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.14306605,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-15",
+      "need": "Existe negligência com um idoso da família",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.10116297,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-16",
+      "need": "Preciso de apoio por violação de direitos",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CREAS": 0.30713882,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-17",
+      "need": "Busco acompanhamento especializado",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.28474046,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-18",
+      "need": "Preciso cumprir medida socioeducativa",
+      "expected_types": [
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.24779767,
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-19",
+      "need": "Estou vivendo na rua há semanas",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.30086214,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-20",
+      "need": "Durmo na rua atualmente",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.30086214,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-21",
+      "need": "Não possuo moradia",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.48974366,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-22",
+      "need": "Busco um Centro POP para orientação",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [
+        "CENTRO_POP"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.37733321,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-23",
+      "need": "Sou uma pessoa em situação de rua",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.48974366,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-24",
+      "need": "Estou sem teto desde ontem",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [
+        "CENTRO_POP"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.48974366,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-25",
+      "need": "Quero Cadastro Único e apoio por violência psicológica",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CRAS",
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CRAS",
+        "CREAS"
+      ],
+      "scores": {
+        "CRAS": 0.3234315,
+        "CREAS": 0.30139284,
+        "CENTRO_POP": 0.0
+      },
+      "outcome": "multiple_matches"
+    },
+    {
+      "id": "v2-26",
+      "need": "Estou sem moradia e preciso de cadastro único",
+      "expected_types": [
+        "CRAS",
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP",
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CENTRO_POP",
+        "CRAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.48974366,
+        "CRAS": 0.3234315,
+        "CREAS": 0.0
+      },
+      "outcome": "multiple_matches"
+    },
+    {
+      "id": "v2-27",
+      "need": "Vivo na rua e sofri violência física",
+      "expected_types": [
+        "CENTRO_POP",
+        "CREAS"
+      ],
+      "predicted_types": [
+        "CREAS",
+        "CENTRO_POP"
+      ],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CREAS": 0.30139284,
+        "CENTRO_POP": 0.30086214,
+        "CRAS": 0.0
+      },
+      "outcome": "multiple_matches"
+    },
+    {
+      "id": "v2-28",
+      "need": "Preciso de CRAS, CREAS e Centro POP",
+      "expected_types": [
+        "CRAS",
+        "CREAS",
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP",
+        "CRAS",
+        "CREAS"
+      ],
+      "baseline_types": [
+        "CENTRO_POP",
+        "CRAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.37733321,
+        "CRAS": 0.20305275,
+        "CREAS": 0.20163499
+      },
+      "outcome": "multiple_matches"
+    },
+    {
+      "id": "v2-29",
+      "need": "Não quero o CRAS; preciso do Centro POP",
+      "expected_types": [
+        "CENTRO_POP"
+      ],
+      "predicted_types": [
+        "CENTRO_POP"
+      ],
+      "baseline_types": [
+        "CENTRO_POP",
+        "CRAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.37733321,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-30",
+      "need": "Não sofro violência, mas preciso do Bolsa Família",
+      "expected_types": [
+        "CRAS"
+      ],
+      "predicted_types": [
+        "CRAS"
+      ],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CRAS": 0.24954001,
+        "CENTRO_POP": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "matched"
+    },
+    {
+      "id": "v2-31",
+      "need": "Quero trocar o teto solar do carro",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-32",
+      "need": "Qual aplicação de renda fixa devo escolher?",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-33",
+      "need": "A rua da escola está esburacada",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-34",
+      "need": "Não desejo atendimento do CREAS",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [
+        "CREAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-35",
+      "need": "Jamais pedi CRAS nem CREAS",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [
+        "CRAS",
+        "CREAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-36",
+      "need": "Quero um cadastro de produto no mercado",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-37",
+      "need": "Onde encontro um dentista?",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-38",
+      "need": "Como renovar um passaporte?",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-39",
+      "need": "Não estou sem moradia",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [
+        "CENTRO_POP"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    },
+    {
+      "id": "v2-40",
+      "need": "Minha família não precisa de cadastro único",
+      "expected_types": [],
+      "predicted_types": [],
+      "baseline_types": [
+        "CRAS"
+      ],
+      "scores": {
+        "CENTRO_POP": 0.0,
+        "CRAS": 0.0,
+        "CREAS": 0.0
+      },
+      "outcome": "no_match"
+    }
+  ]
+}

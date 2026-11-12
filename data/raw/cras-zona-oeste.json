@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 33458632914267,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330931",
+    "title": "CRAS — ZONA OESTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CRAS",
+  "region": "ZONA OESTE",
+  "records": [
+    {
+      "name": "CRAS BUTANTÃ",
+      "fields": {
+        "address": "Avenida Junta Mizumoto, 591 - Vila Sônia, São Paulo/SP, CEP 05537-070",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasbutanta@prefeitura.sp.gov.br",
+        "phone": "(11) 3742-7550"
+      }
+    },
+    {
+      "name": "CRAS LAPA",
+      "fields": {
+        "address": "Rua Guaicurus, 1000 - Vila Romana, São Paulo/SP, CEP 05051-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craslapa@prefeitura.sp.gov.br",
+        "phone": "(11) 3672-5994"
+      }
+    },
+    {
+      "name": "CRAS PINHEIROS",
+      "fields": {
+        "address": "Rua Mourato Coelho, 104 - Pinheiros, São Paulo/SP, CEP 05417-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craspinheiros@prefeitura.sp.gov.br",
+        "phone": "(11) 2821-4986"
+      }
+    }
+  ]
+}

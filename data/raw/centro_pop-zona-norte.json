@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 38897173198068,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/331299",
+    "title": "CENTRO POP — ZONA NORTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CENTRO_POP",
+  "region": "ZONA NORTE",
+  "records": [
+    {
+      "name": "Centro POP Santana",
+      "fields": {
+        "address": "Rua Amaral Gama, 240 – Santana, São Paulo/SP, CEP 02018-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspopsantana@prefeitura.sp.gov.br",
+        "phone": "(11) 2950-1289 / 2959-0079"
+      }
+    },
+    {
+      "name": "Centro POP Vila Maria",
+      "fields": {
+        "address": "Rua do Imperador, 1660 – Vila Maria, São Paulo/SP, CEP 02074-002",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "smadscpvmaria@prefeitura.sp.gov.br",
+        "phone": "(11) 2221-1006"
+      }
+    }
+  ]
+}

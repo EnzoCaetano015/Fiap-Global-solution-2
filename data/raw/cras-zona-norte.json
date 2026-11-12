@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 61721572548295,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_basica/330928",
+    "title": "CRAS — ZONA NORTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CRAS",
+  "region": "ZONA NORTE",
+  "records": [
+    {
+      "name": "CRAS ANHANGUERA",
+      "fields": {
+        "address": "Av. Piero Tricca, 27, Jardim Santa Fé- Anhanguera, São Paulo/SP, CEP 05271-240",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasanhanguera@prefeitura.sp.gov.br",
+        "phone": "(11) 3911-3906 / 3911-6874"
+      }
+    },
+    {
+      "name": "CRAS BRASILÂNDIA I",
+      "fields": {
+        "address": "Rua Barão de Santo Angelo, 147- Brasilândia, São Paulo/SP, CEP 02842-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasbrasilandia@prefeitura.sp.gov.br",
+        "phone": "(11) 3921-3877"
+      }
+    },
+    {
+      "name": "CRAS BRASILÂNDIA II",
+      "fields": {
+        "address": "Av. Itaberaba, 3666, Jardim Maracanã- Brasilândia, São Paulo/SP, CEP 02739-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasbrasilandia2@prefeitura.sp.gov.br",
+        "phone": "(11) 3983-3063 / 3982-2186"
+      }
+    },
+    {
+      "name": "CRAS BRASILÂNDIA III",
+      "fields": {
+        "address": "Rua Ibiraiaras, 372, Jardim Vista Alegre - Brasilândia, São Paulo/SP, CEP 02878-080",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasbrasilandia3@prefeitura.sp.gov.br",
+        "phone": "(11) 3983-1913 / 3982-8051"
+      }
+    },
+    {
+      "name": "CRAS CACHOEIRINHA",
+      "fields": {
+        "address": "Av. Imirim, 4328, Vila Nova Cachoeirinha - Cachoeirinha, São Paulo/SP, CEP 02464-700",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascachoeirinha@prefeitura.sp.gov.br",
+        "phone": "(11) 3585-2344"
+      }
+    },
+    {
+      "name": "CRAS CASA VERDE",
+      "fields": {
+        "address": "Av. Eng. Caetano Álvares, 3054 - Casa Verde, São Paulo/SP, CEP 02546-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crascasaverde@prefeitura.sp.gov.br",
+        "phone": "(11) 2236-4643 / 2236-5518"
+      }
+    },
+    {
+      "name": "CRAS FREGUESIA DO Ó",
+      "fields": {
+        "address": "Av. Itaberaba, 924 , Freguesia do Ó - Brasilândia, São Paulo/SP, CEP 02739-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasfreguesiadoo@prefeitura.sp.gov.br",
+        "phone": "(11) 3572-2266 / 3976-5432"
+      }
+    },
+    {
+      "name": "CRAS JAÇANÃ",
+      "fields": {
+        "address": "Av. Guapira, 2145 - Jaçanã, São Paulo/SP, CEP 02265-002",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasjacana@prefeitura.sp.gov.br",
+        "phone": "(11) 2242-4047"
+      }
+    },
+    {
+      "name": "CRAS JARAGUÁ",
+      "fields": {
+        "address": "Rua Barra da Forquilha, 300, Parque Panamericano Jaraguá, São Paulo/SP, CEP 02993-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasjaragua@prefeitura.sp.gov.br",
+        "phone": "(11) 3942-4860 / 3947-1975"
+      }
+    },
+    {
+      "name": "CRAS PERUS",
+      "fields": {
+        "address": "Rua Padre Manuel Campello, 40 -Perus, São Paulo/SP, CEP 05206-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasperus@prefeitura.sp.gov.br",
+        "phone": "(11) 3917-0795"
+      }
+    },
+    {
+      "name": "CRAS PIRITUBA",
+      "fields": {
+        "address": "Rua Guerino Giovani Leardini, 290 - Pirituba, São Paulo/SP, CEP 02937-040",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "craspirituba@prefeitura.sp.gov.br",
+        "phone": "(11) 2183-1067 / 2183-1063"
+      }
+    },
+    {
+      "name": "CRAS SANTANA",
+      "fields": {
+        "address": "Av. Voluntários da Pátria, 4649 - Mandaqui, São Paulo/SP, CEP 02401-400",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crassantana@prefeitura.sp.gov.br",
+        "phone": "(11) 4571-0699 / 2281-5862"
+      }
+    },
+    {
+      "name": "CRAS TREMEMBÉ",
+      "fields": {
+        "address": "Av. Mario Pernambuco, 43 - Vila Mazzei, São Paulo/SP, CEP 02314-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crastremembe@prefeitura.sp.gov.br",
+        "phone": "(11) 2261-2365 / 2261-2303"
+      }
+    },
+    {
+      "name": "CRAS VILA MARIA",
+      "fields": {
+        "address": "Praça Santo Eduardo, 162 - Vila Maria, São Paulo/SP, CEP 02113-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilamariaguilherme@prefeitura.sp.gov.br",
+        "phone": "(11) 3411-3162"
+      }
+    },
+    {
+      "name": "CRAS VILA MEDEIROS",
+      "fields": {
+        "address": "Av. Gustavo Adolfo, 2202, Vila Medeiros, São Paulo/SP, CEP 02209-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "crasvilamedeiros@prefeitura.sp.gov.br",
+        "phone": "(11) 2939-1856 / 2209-0098"
+      }
+    }
+  ]
+}

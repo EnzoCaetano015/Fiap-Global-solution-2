@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 123667735872171,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330936",
+    "title": "CREAS — ZONA LESTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CREAS",
+  "region": "ZONA LESTE",
+  "records": [
+    {
+      "name": "CREAS Aricanduva",
+      "fields": {
+        "address": "Rua São Constâncio, 457- Vila Mafra, São Paulo/SP, CEP 03414-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasaricanduva@prefeitura.sp.gov.br",
+        "phone": "(11) 2268-1793"
+      }
+    },
+    {
+      "name": "CREAS Cidade Tiradentes",
+      "fields": {
+        "address": "Rua Nascer do Sol, 529 - Cidade Tiradentes, São Paulo/SP, CEP 08485-020",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creascidadetiradentes@prefeitura.sp.gov.br",
+        "phone": "(11) 2363-9873"
+      }
+    },
+    {
+      "name": "CREAS Ermelino Matarazzo",
+      "fields": {
+        "address": "Avenida Boturussu, 1626, Parque Boturussu - Ermelino Matarazzo, São Paulo/SP, CEP 03802-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasermelinomatarazzo@prefeitura.sp.gov.br",
+        "phone": "(11) 2541-7882 / 2541-7828"
+      }
+    },
+    {
+      "name": "CREAS Guaianases",
+      "fields": {
+        "address": "Rua Nabuco de Abreu, 06 - Guaianases, São Paulo/SP, CEP 08410-190",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasguaianases@prefeitura.sp.gov.br",
+        "phone": "(11) 2153-6336"
+      }
+    },
+    {
+      "name": "CREAS Itaim Paulista",
+      "fields": {
+        "address": "Rua Celso Barbosa de Lima, 501/503, Vila Curuçá- Itaim Paulista, São Paulo/SP, CEP 08160-600",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasitaimpaulista@prefeitura.sp.gov.br",
+        "phone": "(11) 2156-3814"
+      }
+    },
+    {
+      "name": "CREAS Itaquera",
+      "fields": {
+        "address": "Av. Maria Luiza Americano, 1877, Cidade Líder- Itaquera, São Paulo/SP, CEP 08275-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasitaquera@prefeitura.sp.gov.br",
+        "phone": "(11) 2747-1576 / 2745-5900 / 2743-6228 (NPJ)"
+      }
+    },
+    {
+      "name": "CREAS Mooca",
+      "fields": {
+        "address": "Rua Síria, 300- Tatuapé, São Paulo/SP, CEP 03086-040",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasmooca@prefeitura.sp.gov.br",
+        "phone": "(11) 2225-1302 / 2092-2112"
+      }
+    },
+    {
+      "name": "CREAS Penha",
+      "fields": {
+        "address": "Rua Antonio Taborda, 37",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspenha@prefeitura.sp.gov.br",
+        "phone": "2023-0770 /2023- 0771"
+      }
+    },
+    {
+      "name": "CREAS Sapopemba",
+      "fields": {
+        "address": "Avenida Sapopemba, 9590",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creassapopemba@prefeitura.sp.gov.br",
+        "phone": "3556-4806 / 2211-8120"
+      }
+    },
+    {
+      "name": "CREAS São Mateus",
+      "fields": {
+        "address": "Rua Elísio Ferreira, 519",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creassaomateus@prefeitura.sp.gov.br",
+        "phone": "2012-6406 / 6092/ 5987 (NPJ)"
+      }
+    },
+    {
+      "name": "CREAS São Miguel Paulista",
+      "fields": {
+        "address": "Rua Doutor José Guilherme Eiras, 308",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creassaomiguel@prefeitura.sp.gov.br",
+        "phone": "2031-5859/ 2031-4459"
+      }
+    },
+    {
+      "name": "CREAS Vila Prudente",
+      "fields": {
+        "address": "Avenida Paes de Barros, 3349 / 3355",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasvilaprudente@prefeitura.sp.gov.br",
+        "phone": "4571-0792/ 4571-0790"
+      }
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "synthetic": true,
+  "purpose": "Final technical evaluation; not human-validated. Authored after profile freeze, before scoring.",
+  "cases": [
+    {
+      "id": "eval-01",
+      "need": "Quero fazer a inscrição no Cadastro Único.",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-02",
+      "need": "É possível atualizar o CadÚnico da minha família?",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-03",
+      "need": "Informações sobre Bolsa Família e cadastro.",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-04",
+      "need": "Onde buscar benefícios para uma família sem renda?",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-05",
+      "need": "Busco acompanhamento familiar para fortalecer vínculos familiares.",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-06",
+      "need": "Preciso de apoio por pobreza e vulnerabilidade.",
+      "expected_types": [
+        "CRAS"
+      ]
+    },
+    {
+      "id": "eval-07",
+      "need": "Uma criança está em situação de trabalho infantil.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-08",
+      "need": "Sofri agressão e preciso de orientação.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-09",
+      "need": "Quero orientação sobre negligência contra uma pessoa.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-10",
+      "need": "Há violência psicológica na família.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-11",
+      "need": "Busco acompanhamento por violação de direitos.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-12",
+      "need": "Preciso de orientação por discriminação.",
+      "expected_types": [
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-13",
+      "need": "Estou dormindo na rua e quero orientação.",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-14",
+      "need": "Atendimento para população em situação de rua.",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-15",
+      "need": "Minha família está sem moradia.",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-16",
+      "need": "Quero procurar o Centro POP.",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-17",
+      "need": "Estou vivendo na rua, sem teto.",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-18",
+      "need": "Onde encontro acolhida para pessoas em situação de rua?",
+      "expected_types": [
+        "CENTRO_POP"
+      ]
+    },
+    {
+      "id": "eval-19",
+      "need": "Preciso regularizar o cadastro e tratar uma violação de direitos.",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-20",
+      "need": "Estou em situação de rua e sofrendo violência física.",
+      "expected_types": [
+        "CENTRO_POP",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-21",
+      "need": "Quero falar com um CRAS ou CREAS sobre meu caso.",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-22",
+      "need": "Preciso de Cadastro Único, mas também há negligência na família.",
+      "expected_types": [
+        "CRAS",
+        "CREAS"
+      ]
+    },
+    {
+      "id": "eval-23",
+      "need": "Gostaria de renovar o passaporte.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-24",
+      "need": "Como marcar uma consulta com dentista?",
+      "expected_types": []
+    },
+    {
+      "id": "eval-25",
+      "need": "Qual ônibus passa na minha rua?",
+      "expected_types": []
+    },
+    {
+      "id": "eval-26",
+      "need": "Não quero atualizar meu cadastro único.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-27",
+      "need": "Preciso declarar imposto de renda.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-28",
+      "need": "Desejo informações.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-29",
+      "need": "Aprender programação em Python.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-30",
+      "need": "Preciso consertar meu computador.",
+      "expected_types": []
+    },
+    {
+      "id": "eval-31",
+      "need": "Quanto custa uma passagem de avião?",
+      "expected_types": []
+    },
+    {
+      "id": "eval-32",
+      "need": "Não estou em situação de rua; quero uma linha de ônibus.",
+      "expected_types": []
+    }
+  ]
+}

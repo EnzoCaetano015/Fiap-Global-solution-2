@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 256748042492279,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330933",
+    "title": "CREAS — CENTRO",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CREAS",
+  "region": "CENTRO",
+  "records": [
+    {
+      "name": "CREAS Sé",
+      "fields": {
+        "address": "Avenida Tiradentes, 749 - Bom Retiro, São Paulo/SP, CEP 01102-010",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasse@prefeitura.sp.gov.br",
+        "phone": "(11) 2383-4486"
+      }
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "cliVersion": "0.10.0",
+  "patterns": [
+    {
+      "application": "backend",
+      "id": "local/backend-module@1",
+      "manifest": "src/backend/.archbase/patterns/app--modules/local--backend-module--1/manifest.yaml",
+      "kind": "project-adaptation",
+      "files": {
+        "manifest.yaml": "d8a9de12228196975e456246fb5c71cbf53278578129784ad9179099dfd18c9e",
+        "models.py.md": "e9d592020f29334b20b583c8ade5d1b80cb1af66d52f1e9d39e0ac34d987287c",
+        "repository.py.md": "44e0e85605a8194b9eac3dea75aa318f35d9571f20c9554b0f6f1d04ec18674a",
+        "router.py.md": "3ce9d1433de86d66a68f8cd764b39b27b5171b4cd7d9a1103587938844c2cf6f",
+        "schemas.py.md": "0587529666e0bfa6cbbb03fdddf70554f842ac0e17ee94ef680711680f22ebab",
+        "service.py.md": "155723c8ec7288496e170501c3d6dd814d6324df0d93784131ce6d11deaede01"
+      }
+    },
+    {
+      "application": "backend",
+      "id": "python/repository@8462",
+      "manifest": "src/backend/.archbase/patterns/reference--python-repository/python--repository--8462/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "fbc616db4dce27d9fd137797ea205ea82cf586cc13172cad7a8edf44af427591",
+        "repository.py.md": "b80870ad4ba02e2705a696afab65f213158930892912b58e8b332677068866ef"
+      }
+    },
+    {
+      "application": "backend",
+      "id": "python/router@2784",
+      "manifest": "src/backend/.archbase/patterns/reference--python-router/python--router--2784/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "7826fd8ef138591d894d9408047fed804de5c813e2ee7e91fdb5e0a185cf3731",
+        "router.py.md": "2b2d7ae7c3c343404a459db43f023bda68f074c00809ec63f8216c0db897a132"
+      }
+    },
+    {
+      "application": "backend",
+      "id": "python/schemas@3950",
+      "manifest": "src/backend/.archbase/patterns/reference--python-schemas/python--schemas--3950/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "3a4f946b8699f4f1d61d6f0e1b85e689c5e173488e5d3289e78d378a9335134b",
+        "schemas.py.md": "e4a658841141f1a048e3e3d97480f9325b976d590c8099a18006d1cf0c055c9d"
+      }
+    },
+    {
+      "application": "backend",
+      "id": "python/service@7315",
+      "manifest": "src/backend/.archbase/patterns/reference--python-service/python--service--7315/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "27679a075b9a6afe6b5005b3409ba11b16fdcb4f0e13e0cb0317ac77f8f41ff0",
+        "service.py.md": "01855964a0b07fb6754435c132ac1d9e547e5cdc93eab21be13d413026cf56b7"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/api-routes@2648",
+      "manifest": "src/frontend/.archbase/patterns/reference--api-routes/react-tailwind--api-routes--2648/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "30c314e1214f4d963dfbc35df05f3f4b4356d151cc8e3594f4d9224eee436dd2",
+        "routes.ts.md": "8f6b1871106b7426bdb7eec4fccd96f4a3c3183e35f4b92c75df7904b7346ef0"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "local/api-infrastructure@1",
+      "manifest": "src/frontend/.archbase/patterns/src--api/local--api-infrastructure--1/manifest.yaml",
+      "kind": "project-adaptation",
+      "files": {
+        "http.ts.md": "7c127cf2dd7f7a9b2ed991cb69434206b229d853253ad095b12d4e073281997b",
+        "manifest.yaml": "761409bb6bad0bc3796de920861ff5cab3355a9ae5ca710fe81d68f5ef996bf3",
+        "queryClient.ts.md": "d4cf921e05cf28f8d9bed7b87d5973a46fb32674b84ed0eb4b4cabec6ac977cb",
+        "routes.ts.md": "a7dd95dc7d0e91a663a791137e8a3a981f54df37a4787f51bd0f04b075506800"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/api-controller@7251",
+      "manifest": "src/frontend/.archbase/patterns/src--api--controllers/react-tailwind--api-controller--7251/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "example.ts.md": "7a442f316a8d7fb8e34608298a00d1e6a89f0223eb42add86cd5677a7a39d1db",
+        "manifest.yaml": "cd76ce8893d4ddefd838ee2229fbbe457fc76e73d43b6202405561d237144326"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/api-model@4380",
+      "manifest": "src/frontend/.archbase/patterns/src--api--models/react-tailwind--api-model--4380/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "example.types.ts.md": "aa9b929f44b13fff2917e3721100a6b2fa44b0ad8761d27d18ff9eef15150dd2",
+        "manifest.yaml": "e201fbdd5c050f520826fbfd6cc7c266be0d8ea81ffa73206dca384cd41c7a4a"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/component@5463",
+      "manifest": "src/frontend/.archbase/patterns/src--components/react-tailwind--component--5463/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "Example/Example.tsx.md": "bf85b61befff94bfade7b139fb66b4149765f7da738bd0a7918ae149f06b0c60",
+        "Example/Example.types.ts.md": "bd375f9a413e759b6079dd46c74485bfb5d10b023cc84a59b2b241a8eb27f8cf",
+        "manifest.yaml": "eb980029d182e6cf53648b497c8ffe9186e015149180fcbb4d06cad450fbc79d"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/ui-primitive@7924",
+      "manifest": "src/frontend/.archbase/patterns/src--components--ui/react-tailwind--ui-primitive--7924/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "button.tsx.md": "0f5aa07a868bfbd0e4fa460a56c26f0c525e44b1668302a6685647a25a36b330",
+        "manifest.yaml": "53bee33c7e6c1bfe29a295f17061924b1feefd4c8572b5d2ec078c1ae7ce9261"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react/util@3469",
+      "manifest": "src/frontend/.archbase/patterns/src--lib/react--util--3469/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "example.ts.md": "9a1daa5b6d82fdc69b1a3ccbcda6ee541015e9dbbfdbe9f36f5b1f564e365654",
+        "manifest.yaml": "0a909c0efc1506cce80f9a34c710e2cae2a712d711195bd50a0a0a5441e46ede"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react/hook@8534",
+      "manifest": "src/frontend/.archbase/patterns/src--lib--hooks/react--hook--8534/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "4c84e4308a72600657211d08ea25887bee3055de80ea5f45da2fd96f912b928c",
+        "useExample.ts.md": "76462529adc8cb7b60a882bc60a656f4bb818777eddced6b33e24eb68480a69b"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/page@6592",
+      "manifest": "src/frontend/.archbase/patterns/src--pages/react-tailwind--page--6592/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "Example/Example.hook.ts.md": "0a206c77bcfeb4c5e9d6e125d40b718e5f731274cd923bd56545a44014c30750",
+        "Example/Example.schema.ts.md": "74ada2ee3a783825d882d65b0368c86238d3b4f1cbe07231a3cdf4851c2822ae",
+        "Example/Example.tsx.md": "a9ba66cef43368451d4aef7787230995ceb3e9694518d9723a47fd17b8714a10",
+        "Example/Example.utils.ts.md": "c1709c1ee916d5b41201f95e0ae0e9d30c53f377c54a750d7e2e92b2cd313c30",
+        "manifest.yaml": "abe3b4d5c891142606c2af231d95fbe05c3bd8e3dc0785ed59df5a53bc460258"
+      }
+    },
+    {
+      "application": "frontend",
+      "id": "react-tailwind/routes@2159",
+      "manifest": "src/frontend/.archbase/patterns/src--routes/react-tailwind--routes--2159/manifest.yaml",
+      "kind": "official-reference",
+      "files": {
+        "manifest.yaml": "01f624d50e390eb3bb7e2dfb13192ce4e0924a431bca03564f4a617b601c1b33",
+        "routes/index.tsx.md": "a276a3111f2579c3dd739b8ffb8078462bd8627b81909347cfb328853ffc0dcc",
+        "routes/pages.ts.md": "a8199ca9d8b25bcd4f1d6ee1e5b647b6185fbb14ea870ae4b16a912cf46f5a02"
+      }
+    }
+  ]
+}

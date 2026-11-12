@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "catalog_sha256": "cae455f56b5086d833a4d1538170b459d046edce3e8be82dc97a0aff71c073ff",
+  "raw_manifest_sha256": "6d8eb17250f0f290deb86c69ebfc064c4047095db83149483cb14ed2a3b66c96",
+  "unit_count": 92,
+  "by_type": {
+    "CENTRO_POP": 6,
+    "CRAS": 54,
+    "CREAS": 32
+  },
+  "missing": {
+    "address": 0,
+    "district": 92,
+    "phone": 0,
+    "email": 0,
+    "opening_hours": 0,
+    "latitude": 92,
+    "longitude": 92
+  },
+  "review": "Conferência documental da extração; sem confirmação presencial ou telefônica. Descrições editoriais por tipo, baseadas nas páginas de apresentação.",
+  "limitations": [
+    "Distrito não é inferido de bairro ou nome da unidade.",
+    "Nenhuma coordenada ou informação de acessibilidade foi presumida.",
+    "Catálogo documenta as listas consultadas; não garante que os registros estejam atualizados ou que haja atendimento disponível."
+  ]
+}

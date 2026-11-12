@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "source": {
+    "id": 44667054468387,
+    "url": "https://www2.prefeitura.sp.gov.br/web/assistencia_social/w/protecao_social_especial/330934",
+    "title": "CREAS — ZONA NORTE",
+    "collected_on": "2026-11-11",
+    "notes": "Recorte institucional; responsáveis removidos antes de salvar. Sem confirmação por telefone."
+  },
+  "type": "CREAS",
+  "region": "ZONA NORTE",
+  "records": [
+    {
+      "name": "CREAS Casa Verde/Cachoeirinha",
+      "fields": {
+        "address": "Rua Crisólia, 53 - Casa Verde, São Paulo/SP, CEP 02675-031",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creascasaverde@prefeitura.sp.gov.br",
+        "phone": "(11) 3856-9463"
+      }
+    },
+    {
+      "name": "CREAS Freguesia do Ó/Brasilândia",
+      "fields": {
+        "address": "Rua Parapuã, 160 Rua Ibiraiaras, 372 - Brasilândia - CEP 02878-080",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasfreguesiadoo@prefeitura.sp.gov.br",
+        "phone": "(11) 3978-2984 / 3977-8925 / 5413-6419"
+      }
+    },
+    {
+      "name": "CREAS Jaçanã/Tremembé",
+      "fields": {
+        "address": "Avenida Mário Pernambuco, 43, Vila Mazzei- Jaçanã, São Paulo/SP, CEP 02314-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creastremembe@prefeitura.sp.gov.br",
+        "phone": "(11) 2261-1314 / 2203-1443"
+      }
+    },
+    {
+      "name": "CREAS Perus",
+      "fields": {
+        "address": "Rua Gonçalves de Andrade, 369, Vila Nova- Perus,São Paulo/SP, CEP 02314-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasperus@prefeitura.sp.gov.br",
+        "phone": "(11) 3917-6380 / 3918-5008"
+      }
+    },
+    {
+      "name": "CREAS Pirituba",
+      "fields": {
+        "address": "Rua Comendador Feiz Zarzur, 15 A - Jaraguá, São Paulo/SP, CEP 02993-000",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creaspirituba@prefeitura.sp.gov.br",
+        "phone": "(11) 3972-4171 / 97798-0859"
+      }
+    },
+    {
+      "name": "CREAS Santana/Tucuruvi",
+      "fields": {
+        "address": "Rua Voluntários da Pátria, 4649, Mandaqui - Santana, São Paulo/SP, CEP 02401-400",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creassantana@prefeitura.sp.gov.br",
+        "phone": "(11) 4571-0687 / 4571-0694 / 4571-0683"
+      }
+    },
+    {
+      "name": "CREAS Vila Maria/Vila Guilherme",
+      "fields": {
+        "address": "Rua Soldado José Antônio Moreira, 546 - Vila Maria, São Paulo/SP, CEP 02143-060",
+        "opening_hours": "Segunda a sexta-feira, das 8h às 18h",
+        "email": "creasvilamaria@prefeitura.sp.gov.br",
+        "phone": "(11) 2201-5807 / 2949-6495"
+      }
+    }
+  ]
+}

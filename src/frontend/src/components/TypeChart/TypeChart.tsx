@@ -9,7 +9,7 @@ export function TypeChart({ values }: TypeChartProps) {
     .join("; ");
   return (
     <figure
-      className="mb-6 rounded-lg border border-line bg-surface p-6"
+      className="data-panel mb-6"
       aria-label={`Unidades por tipo. ${label}`}
     >
       <figcaption className="mb-6 text-lg font-semibold">

@@ -6,5 +6,5 @@ COPY src/frontend/ ./
 ENV VITE_API_URL=/api/v1
 RUN npm run build
 FROM caddy:2-alpine
-COPY infra/docker/Caddyfile /etc/caddy/Caddyfile
+COPY infra/docker/Caddyfile infra/docker/Caddyfile.public-ip infra/docker/app-routes.caddy /etc/caddy/
 COPY --from=build /app/dist /srv

@@ -2,7 +2,7 @@ import type { DistributionProps } from "./Distribution.types";
 import { typeLabel } from "../../lib/catalog";
 export function Distribution({ title, values }: DistributionProps) {
   return (
-    <section className="min-w-0 rounded-lg border border-line bg-surface p-6">
+    <section className="data-panel">
       <h2>{title}</h2>
       <table aria-label={title}>
         <thead>

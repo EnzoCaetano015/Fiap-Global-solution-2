@@ -1,7 +1,7 @@
 from typing import Annotated
 from fastapi import APIRouter, Depends, HTTPException, Path, Query
 from ...core.schemas import ErrorResponse
-from .schemas import CatalogMetadata, Indicators, UnitList, UnitOut, UnitType
+from .schemas import CatalogMetadata, CatalogQuality, Indicators, UnitList, UnitOut, UnitType
 from .service import CatalogService, get_catalog_service
 
 router = APIRouter(tags=['Catálogo'])
@@ -30,3 +30,8 @@ def indicators(service: Service):
 @router.get('/catalog/metadata', response_model=CatalogMetadata)
 def metadata(service: Service):
     return service.metadata()
+
+
+@router.get('/catalog/quality', response_model=CatalogQuality)
+def quality(service: Service):
+    return service.quality()

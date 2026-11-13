@@ -1,6 +1,6 @@
 # Hospedagem — AWS Academy / EC2
 
-Preparação para uma única EC2 com Docker Compose, SQLite em EBS e proxy Caddy. Nenhum recurso AWS foi criado durante esta implementação. O fluxo local Docker foi validado; permissões e execução no Academy ainda precisam ser verificadas com a sessão do laboratório.
+Uma EC2 com Docker Compose, SQLite em EBS e proxy Caddy foi implantada no AWS Academy. Aplicação: https://184.198.227.186. [Estado e operação atuais](../docs/aws-operacao.md), incluindo alarmes CloudWatch/SNS e certificado público sem domínio. Os procedimentos abaixo também permitem reproduzir a infraestrutura em outra sessão autorizada.
 
 ## Arquitetura
 
@@ -18,7 +18,7 @@ flowchart LR
 
 Não há ALB, NAT Gateway, ECS, ECR, RDS, Route 53, Elastic IP ou novas roles IAM. A EC2 usa o instance profile **já existente**, inicialmente `LabInstanceProfile`. O nome e as permissões variam conforme o laboratório: confirmar no Academy. A API e o banco não têm portas publicadas. A administração usa SSM, sem SSH/porta 22.
 
-O security group começa sem entrada pública. Primeiro teste por túnel SSM. Quando houver domínio, habilite 80/443 explicitamente: Caddy obtém HTTPS quando DNS e acesso aos desafios ACME estiverem corretos. Não publique o formulário de necessidade via HTTP sem TLS.
+O security group começa sem entrada pública. Na implantação atual, o aluno autorizou TCP 80/443 para 0.0.0.0/0. Caddy atende HTTPS com certificado para o IPv4 público, sem domínio, usando perfil ACME shortlived. Administração permanece via SSM, sem SSH. Não publique o formulário via HTTP sem TLS.
 
 ## 1. Testar Docker localmente
 
@@ -94,7 +94,7 @@ python infra/aws/manage.py provision --account 123456789012 --public-cidr 0.0.0.
 python infra/aws/manage.py release --account 123456789012 --site exemplo.seudominio.com --origin https://exemplo.seudominio.com --execute
 ```
 
-Esses comandos usam por padrão perfil academy/região us-east-1; informe outros valores quando necessário. `0.0.0.0/0` abre somente as portas web 80 e 443 para a internet. Para restringir a um CIDR, valide também como a autoridade certificadora alcançará o desafio HTTPS; o fluxo padrão supõe acesso público às portas web. Sem um domínio e uma configuração HTTPS válida, mantenha o preview via SSM.
+Esses comandos usam por padrão perfil academy/região us-east-1; informe outros valores quando necessário. `0.0.0.0/0` abre somente as portas web 80 e 443 para a internet. Para restringir a um CIDR, valide também como a autoridade certificadora alcançará o desafio HTTPS; o fluxo padrão supõe acesso público às portas web. Também é possível usar um IPv4 público em --site e https://IP em --origin; release seleciona Caddyfile.public-ip com ACME shortlived. Sem HTTPS válido, mantenha o preview via SSM. O túnel HTTP descrito acima destina-se ao modo privado :80; a implantação pública redireciona HTTP para HTTPS.
 
 ## Persistência, backup e recuperação
 
@@ -119,7 +119,7 @@ docker compose config --quiet
 # Instalação isolada do validador, sem alterar os locks da aplicação:
 python -m venv .infra-venv
 .infra-venv/Scripts/python.exe -m pip install cfn-lint
-.infra-venv/Scripts/cfn-lint.exe infra/aws/stack.json
+.infra-venv/Scripts/cfn-lint.exe infra/aws/stack.json infra/aws/monitoring.json
 ```
 
 Evidências locais: [validação da infraestrutura](../docs/infra-validacao.md). Regras/patterns ArchBase da aplicação permanecem preservados; infraestrutura está separada em `infra/`. Nenhuma alteração foi necessária nos contratos ou nas camadas Router → Service → Repository.

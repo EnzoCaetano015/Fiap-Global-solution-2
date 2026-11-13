@@ -49,6 +49,31 @@ def metrics(rows: list[dict], key: str) -> dict:
     }
 
 
+def label_metrics(rows: list[dict], key: str) -> dict:
+    """Multilabel binary confusion per type; undefined P/R/F1 are reported as zero."""
+    result = {}
+    def divide(n, d):
+        return n / d if d else 0.0
+    def scores(tp, fp, fn):
+        precision, recall = divide(tp, tp+fp), divide(tp, tp+fn)
+        return {'precision': round(precision, 6), 'recall': round(recall, 6),
+                'f1': round(divide(2*tp, 2*tp+fp+fn), 6)}
+    for kind in ['CRAS', 'CREAS', 'CENTRO_POP']:
+        tp = fp = fn = tn = 0
+        for row in rows:
+            expected, predicted = kind in row['expected_types'], kind in row[key]
+            tp += int(expected and predicted)
+            fp += int(not expected and predicted)
+            fn += int(expected and not predicted)
+            tn += int(not expected and not predicted)
+        result[kind] = {**scores(tp, fp, fn), 'support': tp+fn,
+                        'confusion': {'tp': tp, 'fp': fp, 'fn': fn, 'tn': tn}}
+    totals = {name: sum(row['confusion'][name] for row in result.values()) for name in ['tp', 'fp', 'fn']}
+    return {'by_type': result, 'micro': scores(**totals),
+            'macro': {name: round(sum(row[name] for row in result.values())/3, 6) for name in ['precision','recall','f1']},
+            'zero_division': 0}
+
+
 def regression(engine):
     """Previously seen V1 cases are regression checks, never a new blind evaluation."""
     archive = DATA / 'versions/1.0.0'
@@ -90,6 +115,7 @@ def evaluate() -> dict:
             'frozen_files': frozen['files'], 'evaluation_sha256': digest(DATA / 'evaluation.json'),
             'parameters': {'minimum_similarity': engine.document.minimum_similarity, 'selection': 'all_independently_supported_types', 'method': engine.document.method},
             'model': model_metrics, 'baseline': baseline_metrics,
+            'label_metrics': {'model': label_metrics(rows, 'predicted_types'), 'baseline': label_metrics(rows, 'baseline_types')},
             'regression': regression(engine),
             'failures': [row['id'] for row in rows if set(row['predicted_types']) != set(row['expected_types'])],
             'limitations': ['Apenas três perfis editoriais, não 92 exemplos independentes.', 'Casos sintéticos do mesmo autor não demonstram generalização.',
@@ -109,6 +135,16 @@ def markdown(report: dict) -> str:
               '| ID | Esperado | TF-IDF | Baseline |', '| --- | --- | --- | --- |']
     for row in report['cases']:
         lines.append(f"| {row['id']} | {', '.join(row['expected_types']) or 'sem correspondência'} | {', '.join(row['predicted_types']) or 'sem correspondência'} | {', '.join(row['baseline_types']) or 'sem correspondência'} |")
+    lines += ['', '## Precisão, recall e F1 multirrótulo', '',
+              'Cada tipo é uma decisão binária independente. TP/FP/FN/TN incluem todos os cenários, inclusive fora do escopo. Denominadores zero retornam 0; macro considera os três tipos. Similaridade não é confiança.', '',
+              '| Método / tipo | Precisão | Recall | F1 | TP | FP | FN | TN |', '| --- | --- | --- | --- | --- | --- | --- | --- |']
+    for method, labels in report['label_metrics'].items():
+        for kind, row in labels['by_type'].items():
+            c = row['confusion']
+            lines.append(f"| {method} / {kind} | {row['precision']} | {row['recall']} | {row['f1']} | {c['tp']} | {c['fp']} | {c['fn']} | {c['tn']} |")
+        for average in ['micro', 'macro']:
+            row = labels[average]
+            lines.append(f"| {method} / {average} | {row['precision']} | {row['recall']} | {row['f1']} | — | — | — | — |")
     lines += ['', '## Limitações', '', *['- ' + note for note in report['limitations']], '',
               'Perfis, parâmetros, engine e lock foram congelados antes da primeira execução deste conjunto. Os rótulos são expectativas técnicas propostas para o exercício acadêmico. Não foram ajustados para melhorar os números após a avaliação. Detalhes e hashes no JSON ao lado.']
     return '\n'.join(lines) + '\n'
@@ -120,8 +156,8 @@ def main():
     args = parser.parse_args()
     report = evaluate()
     args.output.mkdir(parents=True, exist_ok=True)
-    (args.output / 'recommendation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    (args.output / 'recommendation.md').write_text(markdown(report), encoding='utf-8')
+    (args.output / 'recommendation.json').write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    (args.output / 'recommendation.md').write_text(markdown(report), encoding='utf-8', newline='\n')
     print(json.dumps({'model': report['model'], 'baseline': report['baseline'], 'failures': report['failures']}, ensure_ascii=False))
 
 

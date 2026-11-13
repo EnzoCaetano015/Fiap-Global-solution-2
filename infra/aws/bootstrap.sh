@@ -1,12 +1,12 @@
 #!/bin/bash
 set -euo pipefail
-dnf install -y docker awscli2 unzip
+dnf install -y docker awscli-2 unzip
 systemctl enable --now docker amazon-ssm-agent
 mkdir -p /usr/local/lib/docker/cli-plugins
 cd /tmp
 curl --fail --location --retry 3 https://github.com/docker/compose/releases/download/v2.39.4/docker-compose-linux-x86_64 -o docker-compose-linux-x86_64
 curl --fail --location --retry 3 https://github.com/docker/compose/releases/download/v2.39.4/checksums.txt -o checksums.txt
-grep ' docker-compose-linux-x86_64$' checksums.txt | sha256sum -c -
+grep ' [*]\?docker-compose-linux-x86_64$' checksums.txt | sha256sum -c -
 install -m 0755 docker-compose-linux-x86_64 /usr/local/lib/docker/cli-plugins/docker-compose
 volume_serial=$(echo '${DataVolume}' | tr -d '-')
 device=''

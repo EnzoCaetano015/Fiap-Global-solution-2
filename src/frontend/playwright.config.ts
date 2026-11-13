@@ -1,9 +1,11 @@
 import { defineConfig, devices } from "@playwright/test";
 import path from "node:path";
-const python = path.resolve(
-  "../backend/.venv",
-  process.platform === "win32" ? "Scripts/python.exe" : "bin/python",
-);
+const python =
+  process.env.E2E_PYTHON ??
+  path.resolve(
+    "../backend/.venv",
+    process.platform === "win32" ? "Scripts/python.exe" : "bin/python",
+  );
 const apiPort = Number(process.env.E2E_API_PORT ?? 8000);
 const webPort = Number(process.env.E2E_WEB_PORT ?? 5173);
 const apiBase = `http://127.0.0.1:${apiPort}`;

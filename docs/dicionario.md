@@ -28,3 +28,9 @@ Tabelas novas iniciam vazias; a CLI carrega o catálogo validado em transação.
 Listagem: page, page_size, total_pages e total antes da paginação. Metadados: loaded_on, collected_on, total_units, types/districts disponíveis e sources. Indicadores: missing_district_count separado de by_district.
 
 O esquema SQL existente foi preservado: Source.notes contém título e observações da origem; DatasetState.loaded_on é a data UTC da importação. Não foi necessário migrar colunas. Nos 92 registros desta versão, distrito e coordenadas são null; não foram inferidos. verified_on refere-se apenas à conferência documental da extração.
+
+## Visão derivada de qualidade (sem migração)
+
+CatalogQuality/QualityGroup/FieldCompleteness são contratos de leitura, não tabelas novas. Grupos globais, por tipo e por fonte são calculados com COUNT, SUM(CASE...), MIN/MAX e LEFT JOIN. A contagem de ausentes é total - presentes; proporção indefinida usa null. Uma fonte sem unidades tem total zero e não soma uma ausência fictícia da linha externa do JOIN. Datas oldest/newest consideram apenas datas conhecidas; unknown_verified_on_count registra as demais.
+
+as_of é a data UTC no instante da consulta, não uma nova data de conferência dos registros. As datas originais e o esquema SQLite foram preservados.

@@ -1,3 +1,5 @@
+import { SpeechControls } from "../SpeechControls/SpeechControls";
+import { recommendationSpeechText } from "../../lib/speechText";
 import { Link } from "react-router-dom";
 import { catalogLink, typeLabel } from "../../lib/catalog";
 import type { ServiceRecommendationProps } from "./ServiceRecommendation.types";
@@ -7,10 +9,8 @@ export function ServiceRecommendationCard({
   district,
 }: ServiceRecommendationProps) {
   return (
-    <article className="min-w-0 rounded-lg border border-line bg-surface p-6">
-      <span className="inline-block rounded-full border border-line px-3 py-1 text-xs">
-        {typeLabel(item.type)}
-      </span>
+    <article className="recommendation-card">
+      <span className="type-badge">{typeLabel(item.type)}</span>
       <h2 className="mt-4">{item.title}</h2>
       <p>{item.description}</p>
       <p className="text-sm">
@@ -48,6 +48,10 @@ export function ServiceRecommendationCard({
           Sem unidades registradas neste filtro.
         </p>
       )}
+      <SpeechControls
+        label="Ouvir orientação"
+        text={recommendationSpeechText(item)}
+      />
     </article>
   );
 }

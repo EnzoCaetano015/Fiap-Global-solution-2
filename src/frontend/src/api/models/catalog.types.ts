@@ -53,3 +53,26 @@ export interface CatalogMetadata extends CatalogStatus {
   districts: string[];
   sources: CatalogSource[];
 }
+
+export interface FieldCompleteness {
+  present_count: number;
+  missing_count: number;
+  completeness: number | null;
+}
+export interface QualityGroup {
+  key: string;
+  label: string;
+  source_url: string | null;
+  total_units: number;
+  fields: Record<string, FieldCompleteness>;
+  oldest_verified_on: string | null;
+  newest_verified_on: string | null;
+  unknown_verified_on_count: number;
+}
+export interface CatalogQuality extends CatalogStatus {
+  as_of: string;
+  total_units: number | null;
+  summary: QualityGroup | null;
+  by_type: QualityGroup[];
+  by_source: QualityGroup[];
+}

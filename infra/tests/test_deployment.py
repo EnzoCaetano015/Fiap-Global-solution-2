@@ -28,6 +28,7 @@ class DeploymentSafetyTests(unittest.TestCase):
                 self.assertEqual((sha,expected),(other,second.read_bytes()))
                 with zipfile.ZipFile(second) as archive:
                     self.assertIn('data/official.json',archive.namelist())
+                    self.assertTrue(all((entry.external_attr >> 16) & 0o777 == 0o644 for entry in archive.infolist()))
                     self.assertNotIn('data/catalog.db',archive.namelist())
                     self.assertFalse(any('.env' in name or '.aws' in name for name in archive.namelist()))
 

@@ -1,0 +1,13 @@
+{
+    admin off
+    default_sni {$SITE_ADDRESS}
+}
+{$SITE_ADDRESS} {
+    tls {
+        issuer acme {
+            dir https://acme-v02.api.letsencrypt.org/directory
+            profile shortlived
+        }
+    }
+    import /etc/caddy/app-routes.caddy
+}

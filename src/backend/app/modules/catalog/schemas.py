@@ -63,3 +63,28 @@ class CatalogMetadata(CatalogStatus):
     types: list[UnitType]
     districts: list[str]
     sources: list[SourceOut]
+
+
+class FieldCompleteness(BaseModel):
+    present_count: int
+    missing_count: int
+    completeness: float | None
+
+
+class QualityGroup(BaseModel):
+    key: str
+    label: str
+    source_url: HttpUrl | None = None
+    total_units: int
+    fields: dict[str, FieldCompleteness]
+    oldest_verified_on: date | None
+    newest_verified_on: date | None
+    unknown_verified_on_count: int
+
+
+class CatalogQuality(CatalogStatus):
+    as_of: date
+    total_units: int | None
+    summary: QualityGroup | None
+    by_type: list[QualityGroup]
+    by_source: list[QualityGroup]

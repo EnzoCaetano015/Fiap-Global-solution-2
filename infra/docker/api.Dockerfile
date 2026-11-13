@@ -3,8 +3,8 @@ ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
 WORKDIR /app/src/backend
 COPY src/backend/requirements.lock.txt ./requirements.lock.txt
 RUN pip install --no-cache-dir -r requirements.lock.txt && useradd --uid 10001 --create-home app
-COPY src/backend/app ./app
-COPY data /app/data
+COPY --chown=10001:10001 src/backend/app ./app
+COPY --chown=10001:10001 data /app/data
 RUN mkdir /state && chown 10001:10001 /state
 USER 10001:10001
 EXPOSE 8000

@@ -25,8 +25,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
         disabled={disabled || pending}
         className={cn(
           "button-primary disabled:cursor-wait disabled:opacity-60",
-          variant === "secondary" &&
-            "bg-transparent text-forest hover:bg-panel",
+          variant === "secondary" && "button-secondary",
           className,
         )}
       >

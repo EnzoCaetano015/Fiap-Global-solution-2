@@ -46,8 +46,14 @@ Página Orientation → hook (estado transitório e cancelamento) → mutation c
 
 O índice público é carregado uma vez por processo; consultas não mudam a matriz/vocabulário e não são armazenadas. Não há integração com LLM, rotas de encaminhamento automático ou migrações SQL. Arquivos de avaliação são cenários sintéticos offline, não requisições de usuários. A navegação para o catálogo transporta apenas filtros validados de tipo/distrito.
 
-## Hospedagem AWS Academy preparada
+## Hospedagem AWS Academy publicada
 
 Uma EC2 Amazon Linux 2023 com o instance profile existente LabInstanceProfile, Docker Compose, Caddy e API em rede interna. Frontend compilado com `/api/v1` na mesma origem; não usa localhost do visitante. SQLite e certificados ficam em EBS criptografado separado. API com um worker e usuário sem privilégios; administração por SSM sem SSH. O security group começa fechado para visitantes.
 
-Template e scripts em [infra](../infra/README.md), sem alteração nos contratos/camadas ou nos patterns gerenciados. Infraestrutura preparada não significa aplicação já publicada. Conta Academy confirmada por STS, template validado remotamente; execução de recursos aguarda revisão do change set.
+Template e scripts em [infra](../infra/README.md), sem alteração nos contratos/camadas ou nos patterns gerenciados. Aplicação publicada em HTTPS público com certificado IPv4, somente portas 80/443 abertas. CloudWatch monitora EC2 e sonda da aplicação; SNS aguarda confirmação da assinatura de e-mail. [Operação](aws-operacao.md).
+
+## Qualidade documental e voz local
+
+GET catalog/quality segue o módulo catalog existente. Repository agrega global/tipo/fonte em SQL com LEFT JOIN e CASE; service converte as contagens em DTOs e proporções sem SQL; router mantém o transporte. Não há migração, escrita pública ou alteração de dados. O dashboard consulta indicadores/metadados/qualidade independentemente para que uma falha não esconda os demais resultados.
+
+SpeechControls usa useSpeech compartilhado para ciclo de vida de vozes e reprodução. Funções puras constroem texto apenas de campos públicos; a necessidade não é parâmetro dessas funções. Há uma única reprodução ativa no documento, com cancelamento ao sair ou invalidar conteúdo. Nenhum transporte/API adicional é necessário para TTS.

@@ -57,6 +57,23 @@ Casos: 40. Falhas do modelo: nenhuma neste conjunto. Valores são proporções d
 | v2-39 | sem correspondência | sem correspondência | CENTRO_POP |
 | v2-40 | sem correspondência | sem correspondência | CRAS |
 
+## Precisão, recall e F1 multirrótulo
+
+Cada tipo é uma decisão binária independente. TP/FP/FN/TN incluem todos os cenários, inclusive fora do escopo. Denominadores zero retornam 0; macro considera os três tipos. Similaridade não é confiança.
+
+| Método / tipo | Precisão | Recall | F1 | TP | FP | FN | TN |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| model / CRAS | 1.0 | 1.0 | 1.0 | 14 | 0 | 0 | 26 |
+| model / CREAS | 1.0 | 1.0 | 1.0 | 11 | 0 | 0 | 29 |
+| model / CENTRO_POP | 1.0 | 1.0 | 1.0 | 10 | 0 | 0 | 30 |
+| model / micro | 1.0 | 1.0 | 1.0 | — | — | — | — |
+| model / macro | 1.0 | 1.0 | 1.0 | — | — | — | — |
+| baseline / CRAS | 0.764706 | 0.928571 | 0.83871 | 13 | 4 | 1 | 22 |
+| baseline / CREAS | 0.818182 | 0.818182 | 0.818182 | 9 | 2 | 2 | 27 |
+| baseline / CENTRO_POP | 0.833333 | 0.5 | 0.625 | 5 | 1 | 5 | 29 |
+| baseline / micro | 0.794118 | 0.771429 | 0.782609 | — | — | — | — |
+| baseline / macro | 0.805407 | 0.748918 | 0.760631 | — | — | — | — |
+
 ## Limitações
 
 - Apenas três perfis editoriais, não 92 exemplos independentes.

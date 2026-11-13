@@ -40,10 +40,7 @@ export function Search() {
           não houver registros, o território não será ampliado.
         </p>
       ) : null}
-      <form
-        onSubmit={submit}
-        className="mb-7 rounded-lg border border-line bg-panel p-5 md:p-6"
-      >
+      <form onSubmit={submit} className="search-form">
         <div className="mb-5">
           <label htmlFor="q">Nome ou endereço da unidade</label>
           <input

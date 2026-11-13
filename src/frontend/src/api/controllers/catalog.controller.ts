@@ -7,6 +7,7 @@ import type {
   UnitList,
   CatalogFilters,
   CatalogMetadata,
+  CatalogQuality,
 } from "../models/catalog.types";
 
 export const catalogKeys = {
@@ -14,6 +15,7 @@ export const catalogKeys = {
   unit: (id: string) => ["catalog", "unit", id] as const,
   indicators: ["catalog", "indicators"] as const,
   metadata: ["catalog", "metadata"] as const,
+  quality: ["catalog", "quality"] as const,
 };
 export function useUnitsQuery(filters: CatalogFilters) {
   return useQuery({
@@ -48,6 +50,15 @@ export function useMetadataQuery() {
     queryKey: catalogKeys.metadata,
     queryFn: async ({ signal }) =>
       (await http.get<CatalogMetadata>(apiRoutes.catalog.metadata, { signal }))
+        .data,
+  });
+}
+
+export function useQualityQuery() {
+  return useQuery({
+    queryKey: catalogKeys.quality,
+    queryFn: async ({ signal }) =>
+      (await http.get<CatalogQuality>(apiRoutes.catalog.quality, { signal }))
         .data,
   });
 }

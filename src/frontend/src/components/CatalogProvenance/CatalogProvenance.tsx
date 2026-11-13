@@ -4,10 +4,7 @@ import type { CatalogProvenanceProps } from "./CatalogProvenance.types";
 export function CatalogProvenance({ metadata }: CatalogProvenanceProps) {
   if (metadata.status !== "loaded") return null;
   return (
-    <section
-      aria-label="Origem dos dados"
-      className="mt-8 rounded-lg border border-line bg-panel p-6"
-    >
+    <section aria-label="Origem dos dados" className="provenance">
       <h2 className="text-lg">Sobre estes dados</h2>
       <p className="mb-2 text-sm">
         Última coleta: <strong>{formatDate(metadata.collected_on)}</strong> ·

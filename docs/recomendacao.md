@@ -24,3 +24,11 @@ Os casos foram preparados pelo mesmo agente para avaliação automatizada do tra
 ## Privacidade
 
 Necessidade apenas em memória; sem persistência SQL, logs de conteúdo, analytics, cache de consultas ou provedores externos. Só o índice de perfis públicos é reutilizado. Corpo inválido não é ecoado nos erros 422. A necessidade não entra na URL nem no armazenamento do navegador. Testes usam entradas sintéticas identificadas.
+
+## Métricas adicionais multirrótulo
+
+O relatório também calcula precisão, recall, F1 e suporte por tipo, médias micro/macro e confusão binária TP/FP/FN/TN por CRAS, CREAS e CENTRO_POP. Um cenário pode ter mais de um tipo esperado e sugerido; não se usa uma matriz 3×3 de rótulo único. Cenários fora do escopo participam como negativos para cada tipo; recomendações indevidas aumentam falsos positivos. Não se criou uma quarta categoria de serviço.
+
+Precisão = TP/(TP+FP); recall = TP/(TP+FN); F1 = 2TP/(2TP+FP+FN). Denominadores zero retornam 0 explicitamente; macro considera sempre os três tipos. Micro agrega contagens antes do cálculo, macro é a média dos escores por tipo. Métricas anteriores continuam no relatório. Os arquivos/modelos congelados e o conjunto final da V2 não foram alterados: são novas medidas sobre as mesmas previsões, sem treinamento ou ajuste posterior do modelo. O histórico V1 permanece byte a byte.
+
+Nos 40 casos artificiais existentes, F1 micro/macro do modelo é 1; a baseline tem F1 micro 0,782609 e macro 0,760631. São resultados restritos aos casos preparados, sem evidência de precisão geral ou validação com cidadãos. Reportar os limites junto dos números.

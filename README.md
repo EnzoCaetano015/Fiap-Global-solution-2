@@ -57,6 +57,11 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 
 ### 🔗 Links do Projeto
 
+- **[Aplicação no AWS Academy](https://184.198.227.186)** — HTTPS público; depende do Learner Lab ativo.
+- **[Operação AWS](docs/aws-operacao.md)** — acesso, monitoramento e recuperação.
+- **[Interface e acessibilidade](docs/interface-e-acessibilidade.md)** — visual editorial e leitura por voz local.
+- **[Conteúdos do semestre](docs/conteudos-semestre.md)** — disciplinas, evidências e limites.
+
 - **[Infraestrutura AWS Academy / EC2](infra/README.md)** — Docker Compose, CloudFormation, publicação via SSM, backup e encerramento.
 
 - **[Repositório GitHub privado](https://github.com/EnzoCaetano015/Global-solution-2)** — código, dados salvos e documentação.
@@ -69,6 +74,8 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 - **PDF único de entrega:** pendente; será produzido em etapa posterior.
 
 ### 🧠 Decisões Técnicas
+
+Interface editorial com fontes locais Newsreader/Manrope e seus arquivos OFL. Leitura de conteúdo institucional por voz local em português, sem microfone ou envio da necessidade ao sintetizador. Indicadores de completude por fonte/tipo usam SQL sem alterar os dados originais.
 
 React/TypeScript/Vite/Tailwind → controllers TanStack Query → FastAPI Router → Service → Repository → SQLAlchemy/SQLite. Padrões ArchBase instalados em raízes próprias de frontend e backend. Navegador não acessa o banco.
 
@@ -83,7 +90,7 @@ React/TypeScript/Vite/Tailwind → controllers TanStack Query → FastAPI Router
 - **Participação na Competição:** [ ] Sim, aceitamos participar / [ ] Não vamos participar. **Decisão pendente do aluno.**
 - Trabalho individual, conforme informado pelo aluno. O enunciado menciona 3–5 integrantes e a plataforma informa mínimo 1; nenhum integrante adicional foi inventado.
 - Repositório privado com convite enviado somente a `fiap-tutoria`. Na última conferência, o aceite estava pendente. [Estado do acesso](docs/github.md).
-- PDF e vídeo permanecem para etapas posteriores. Docker e infraestrutura EC2 para AWS Academy estão preparados e validados localmente; a aplicação ainda não foi implantada na AWS. Não há mapa funcional ou autenticação nesta versão.
+- PDF e vídeo permanecem para etapas posteriores. Aplicação publicada em EC2 no AWS Academy com Docker Compose, HTTPS, CloudWatch e SNS. A assinatura de e-mail dos alertas aguarda confirmação do destinatário. Não há mapa funcional ou autenticação nesta versão.
 - O modelo consulta somente perfis públicos versionados; necessidades são processadas em memória, sem armazenamento, analytics ou envio a provedores externos.
 
 ## 🔧 Como executar o código

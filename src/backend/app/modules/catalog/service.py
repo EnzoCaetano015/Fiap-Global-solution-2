@@ -7,7 +7,7 @@ from fastapi import Depends
 
 from .importer import load_catalog
 from .repository import CatalogRepository, get_catalog_repository
-from .schemas import CatalogMetadata, Indicators, SourceOut, UnitList, UnitOut, UnitType
+from .schemas import CatalogMetadata, CatalogQuality, FieldCompleteness, Indicators, QualityGroup, SourceOut, UnitList, UnitOut, UnitType
 
 NOT_LOADED = 'Base oficial ainda não carregada. Nenhum resultado real está disponível.'
 
@@ -39,6 +39,26 @@ class CatalogService:
         total, by_type, by_district, missing = self.repository.counts()
         return Indicators(status='loaded', message='Indicadores do catálogo, não de impacto social.',
                           total_units=total, by_type=by_type, by_district=by_district, missing_district_count=missing)
+
+    def quality(self) -> CatalogQuality:
+        as_of = datetime.now(timezone.utc).date()
+        if self.repository.state() is None:
+            return CatalogQuality(status='not_loaded', message=NOT_LOADED, as_of=as_of,
+                                  total_units=None, summary=None, by_type=[], by_source=[])
+        summary, by_type, by_source = self.repository.quality()
+        def group(row, key=None, label=None):
+            total = row['total_units']
+            fields = {name: FieldCompleteness(present_count=row[name], missing_count=total-row[name],
+                       completeness=round(row[name]/total, 6) if total else None)
+                      for name in ['address', 'district', 'phone', 'email', 'opening_hours',
+                                   'latitude', 'longitude', 'verified_on']}
+            return QualityGroup(key=str(key if key is not None else row['key']),
+                label=label or row['label'].split(' | ')[0], source_url=row.get('source_url'),
+                total_units=total, fields=fields, oldest_verified_on=row['oldest_verified_on'],
+                newest_verified_on=row['newest_verified_on'], unknown_verified_on_count=total-row['verified_on'])
+        return CatalogQuality(status='loaded', message='Qualidade documental do catálogo; não mede atendimento ou cobertura territorial.',
+            as_of=as_of, total_units=summary['total_units'], summary=group(summary, 'all', 'Catálogo completo'),
+            by_type=[group(row) for row in by_type], by_source=[group(row) for row in by_source])
 
     def metadata(self) -> CatalogMetadata:
         state = self.repository.state()

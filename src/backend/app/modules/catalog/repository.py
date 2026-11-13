@@ -2,7 +2,7 @@ from datetime import date
 from typing import Annotated
 
 from fastapi import Depends
-from sqlalchemy import delete, func, or_, select
+from sqlalchemy import case, delete, func, or_, select
 from sqlalchemy.orm import Session
 
 from ...core.database import get_session
@@ -46,6 +46,32 @@ class CatalogRepository:
             .where(Unit.district.is_not(None)).group_by(Unit.district).order_by(Unit.district)).all())
         missing = self.session.scalar(select(func.count()).select_from(Unit).where(Unit.district.is_(None)))
         return total, by_type, by_district, missing
+
+    def quality(self):
+        """Aggregate in SQL; a LEFT JOIN retains sources with zero units."""
+        fields = ['address', 'district', 'phone', 'email', 'opening_hours',
+                  'latitude', 'longitude', 'verified_on']
+        def columns():
+            result = [func.count(Unit.id).label('total_units'),
+                      func.min(Unit.verified_on).label('oldest_verified_on'),
+                      func.max(Unit.verified_on).label('newest_verified_on')]
+            for name in fields:
+                column = getattr(Unit, name)
+                present = column.is_not(None)
+                if name in ['address', 'district', 'phone', 'email', 'opening_hours']:
+                    present = present & (func.length(func.trim(column)) > 0)
+                result.append(func.coalesce(func.sum(case((present, 1), else_=0)), 0).label(name))
+            return result
+        summary = dict(self.session.execute(select(*columns()).select_from(Unit)).mappings().one())
+        by_type = [dict(row) for row in self.session.execute(
+            select(Unit.type.label('key'), Unit.type.label('label'), *columns())
+            .group_by(Unit.type).order_by(Unit.type)).mappings()]
+        by_source = [dict(row) for row in self.session.execute(
+            select(Source.id.label('key'), func.coalesce(func.nullif(func.trim(Source.notes), ''), 'Fonte sem título').label('label'),
+                   Source.url.label('source_url'), *columns())
+            .select_from(Source).outerjoin(Unit, Unit.source_id == Source.id)
+            .group_by(Source.id, Source.notes, Source.url).order_by(func.coalesce(Source.notes, ''), Source.id)).mappings()]
+        return summary, by_type, by_source
 
     def sources(self):
         return self.session.scalars(select(Source).order_by(Source.url)).all()

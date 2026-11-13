@@ -1,3 +1,4 @@
+import { QualityPanel } from "../../components/QualityPanel/QualityPanel";
 import { PageTitle } from "../../components/ui/PageTitle";
 import { Notice } from "../../components/ui/Notice";
 import { Button } from "../../components/ui/Button";
@@ -10,7 +11,7 @@ import { TypeChart } from "../../components/TypeChart/TypeChart";
 import { useDashboardPage } from "./Dashboard.hook";
 
 export function Dashboard() {
-  const { resource, retry, metadata } = useDashboardPage();
+  const { resource, retry, metadata, quality } = useDashboardPage();
   return (
     <>
       <PageTitle
@@ -59,7 +60,7 @@ export function Dashboard() {
                 values={resource.data.by_district}
               />
             ) : (
-              <section className="rounded-lg border border-line bg-surface p-6">
+              <section className="data-panel">
                 <h2>Por distrito informado</h2>
                 <p>
                   As fontes consultadas não apresentam distrito em um campo
@@ -70,6 +71,16 @@ export function Dashboard() {
             )}
           </div>
         </>
+      )}
+      {quality.resource.state === "loading" ? (
+        <Loading />
+      ) : quality.resource.state === "error" ? (
+        <section className="quality-section">
+          <h2>Qualidade dos dados</h2>
+          <Failure retry={quality.retry} />
+        </section>
+      ) : (
+        <QualityPanel quality={quality.resource.data} />
       )}
       {metadata.resource.state === "ready" ? (
         <CatalogProvenance metadata={metadata.resource.data} />

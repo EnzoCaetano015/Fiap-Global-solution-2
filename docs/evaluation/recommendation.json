@@ -38,6 +38,110 @@
     "multiple_label_exact_match": 0.5,
     "exact_match_rate": 0.65
   },
+  "label_metrics": {
+    "model": {
+      "by_type": {
+        "CRAS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 14,
+          "confusion": {
+            "tp": 14,
+            "fp": 0,
+            "fn": 0,
+            "tn": 26
+          }
+        },
+        "CREAS": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 11,
+          "confusion": {
+            "tp": 11,
+            "fp": 0,
+            "fn": 0,
+            "tn": 29
+          }
+        },
+        "CENTRO_POP": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 10,
+          "confusion": {
+            "tp": 10,
+            "fp": 0,
+            "fn": 0,
+            "tn": 30
+          }
+        }
+      },
+      "micro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "macro": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "zero_division": 0
+    },
+    "baseline": {
+      "by_type": {
+        "CRAS": {
+          "precision": 0.764706,
+          "recall": 0.928571,
+          "f1": 0.83871,
+          "support": 14,
+          "confusion": {
+            "tp": 13,
+            "fp": 4,
+            "fn": 1,
+            "tn": 22
+          }
+        },
+        "CREAS": {
+          "precision": 0.818182,
+          "recall": 0.818182,
+          "f1": 0.818182,
+          "support": 11,
+          "confusion": {
+            "tp": 9,
+            "fp": 2,
+            "fn": 2,
+            "tn": 27
+          }
+        },
+        "CENTRO_POP": {
+          "precision": 0.833333,
+          "recall": 0.5,
+          "f1": 0.625,
+          "support": 10,
+          "confusion": {
+            "tp": 5,
+            "fp": 1,
+            "fn": 5,
+            "tn": 29
+          }
+        }
+      },
+      "micro": {
+        "precision": 0.794118,
+        "recall": 0.771429,
+        "f1": 0.782609
+      },
+      "macro": {
+        "precision": 0.805407,
+        "recall": 0.748918,
+        "f1": 0.760631
+      },
+      "zero_division": 0
+    }
+  },
   "regression": {
     "case_count": 32,
     "single_label_case_count": 18,

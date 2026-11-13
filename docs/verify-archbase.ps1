@@ -46,7 +46,11 @@ $cases = @(
     @('frontend', 'src/pages/Orientation/Orientation.hook.ts', 'react-tailwind/page@6592'),
     @('frontend', 'src/api/controllers/recommendations.controller.ts', 'react-tailwind/api-controller@7251'),
     @('frontend', 'src/api/models/recommendations.types.ts', 'react-tailwind/api-model@4380'),
-    @('frontend', 'src/components/ServiceRecommendation/ServiceRecommendation.tsx', 'react-tailwind/component@5463')
+    @('frontend', 'src/components/ServiceRecommendation/ServiceRecommendation.tsx', 'react-tailwind/component@5463'),
+    @('frontend', 'src/components/SpeechControls/SpeechControls.tsx', 'react-tailwind/component@5463'),
+    @('frontend', 'src/components/QualityPanel/QualityPanel.tsx', 'react-tailwind/component@5463'),
+    @('frontend', 'src/components/ui/Icon.tsx', 'react-tailwind/ui-primitive@7924'),
+    @('frontend', 'src/lib/hooks/useSpeech.ts', 'react/hook@8534')
 )
 foreach ($case in $cases) {
     $applicationRoot = Join-Path $ProjectRoot "src\$($case[0])"

@@ -18,7 +18,10 @@ aws s3 cp "s3://$bucket/releases/$sha.zip" /tmp/perto-release.zip --only-show-er
 echo "$sha  /tmp/perto-release.zip" | sha256sum -c -
 unzip -oq /tmp/perto-release.zip -d "$release"
 cd "$release"
+config=Caddyfile
+if [[ "$site" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]]; then config=Caddyfile.public-ip; fi
 printf 'RELEASE_TAG=%s\nSTATE_DIR=/srv/perto-state\nBIND_ADDRESS=0.0.0.0\nHTTP_PORT=80\nHTTPS_PORT=443\nSITE_ADDRESS=%s\nPUBLIC_ORIGIN=%s\n' "$sha" "$site" "$origin" > runtime.env
+printf 'CADDY_CONFIG=%s\n' "$config" >> runtime.env
 chmod 600 runtime.env
 export DOCKER_BUILDKIT=0
 docker build -f infra/docker/api.Dockerfile -t "perto-api:$sha" .

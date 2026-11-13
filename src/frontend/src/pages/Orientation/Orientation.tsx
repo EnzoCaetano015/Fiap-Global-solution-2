@@ -34,10 +34,7 @@ export function Orientation() {
         Descreva brevemente o que você procura. A ferramenta compara seu texto
         com os perfis de CRAS, CREAS e Centro POP.
       </PageTitle>
-      <form
-        onSubmit={submit}
-        className="rounded-lg border border-line bg-panel p-5 md:p-7"
-      >
+      <form onSubmit={submit} className="orientation-form">
         <label htmlFor="need">Qual é sua necessidade?</label>
         <textarea
           id="need"

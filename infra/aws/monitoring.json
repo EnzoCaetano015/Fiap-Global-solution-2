@@ -1,0 +1,219 @@
+{
+  "AWSTemplateFormatVersion": "2010-09-09",
+  "Description": "Perto de Voce - operational CloudWatch/SNS monitoring. No IAM resources.",
+  "Parameters": {
+    "InstanceId": {
+      "Type": "AWS::EC2::Instance::Id"
+    },
+    "AlertEmail": {
+      "Type": "String",
+      "NoEcho": true,
+      "Default": ""
+    }
+  },
+  "Conditions": {
+    "HasEmail": {
+      "Fn::Not": [
+        {
+          "Fn::Equals": [
+            {
+              "Ref": "AlertEmail"
+            },
+            ""
+          ]
+        }
+      ]
+    }
+  },
+  "Resources": {
+    "Notifications": {
+      "Type": "AWS::SNS::Topic",
+      "Properties": {
+        "DisplayName": "Perto de Voce - operacao"
+      }
+    },
+    "TopicPolicy": {
+      "Type": "AWS::SNS::TopicPolicy",
+      "Properties": {
+        "Topics": [
+          {
+            "Ref": "Notifications"
+          }
+        ],
+        "PolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "cloudwatch.amazonaws.com"
+              },
+              "Action": "sns:Publish",
+              "Resource": {
+                "Ref": "Notifications"
+              },
+              "Condition": {
+                "StringEquals": {
+                  "aws:SourceAccount": {
+                    "Ref": "AWS::AccountId"
+                  }
+                },
+                "ArnLike": {
+                  "aws:SourceArn": {
+                    "Fn::Sub": "arn:${AWS::Partition}:cloudwatch:${AWS::Region}:${AWS::AccountId}:alarm:${AWS::StackName}-*"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "EmailSubscription": {
+      "Type": "AWS::SNS::Subscription",
+      "Condition": "HasEmail",
+      "Properties": {
+        "Protocol": "email",
+        "Endpoint": {
+          "Ref": "AlertEmail"
+        },
+        "TopicArn": {
+          "Ref": "Notifications"
+        }
+      }
+    },
+    "StatusAlarm": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "DependsOn": "TopicPolicy",
+      "Properties": {
+        "MetricName": "StatusCheckFailed",
+        "Namespace": "AWS/EC2",
+        "Statistic": "Maximum",
+        "Period": 60,
+        "EvaluationPeriods": 2,
+        "DatapointsToAlarm": 2,
+        "Threshold": 0,
+        "ComparisonOperator": "GreaterThanThreshold",
+        "TreatMissingData": "missing",
+        "AlarmName": {
+          "Fn::Sub": "${AWS::StackName}-statusalarm"
+        },
+        "AlarmDescription": "Operational metric only. No citizen text or sensitive payloads.",
+        "Dimensions": [
+          {
+            "Name": "InstanceId",
+            "Value": {
+              "Ref": "InstanceId"
+            }
+          }
+        ],
+        "AlarmActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ],
+        "OKActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ]
+      }
+    },
+    "CpuAlarm": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "DependsOn": "TopicPolicy",
+      "Properties": {
+        "MetricName": "CPUUtilization",
+        "Namespace": "AWS/EC2",
+        "Statistic": "Average",
+        "Period": 300,
+        "EvaluationPeriods": 3,
+        "DatapointsToAlarm": 3,
+        "Threshold": 85,
+        "ComparisonOperator": "GreaterThanThreshold",
+        "TreatMissingData": "notBreaching",
+        "AlarmName": {
+          "Fn::Sub": "${AWS::StackName}-cpualarm"
+        },
+        "AlarmDescription": "Operational metric only. No citizen text or sensitive payloads.",
+        "Dimensions": [
+          {
+            "Name": "InstanceId",
+            "Value": {
+              "Ref": "InstanceId"
+            }
+          }
+        ],
+        "AlarmActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ],
+        "OKActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ]
+      }
+    },
+    "ApplicationAlarm": {
+      "Type": "AWS::CloudWatch::Alarm",
+      "DependsOn": "TopicPolicy",
+      "Properties": {
+        "MetricName": "ApplicationHealthy",
+        "Namespace": "PertoDeVoce/Academy",
+        "Statistic": "Minimum",
+        "Period": 60,
+        "EvaluationPeriods": 2,
+        "DatapointsToAlarm": 2,
+        "Threshold": 1,
+        "ComparisonOperator": "LessThanThreshold",
+        "TreatMissingData": "breaching",
+        "AlarmName": {
+          "Fn::Sub": "${AWS::StackName}-applicationalarm"
+        },
+        "AlarmDescription": "Operational metric only. No citizen text or sensitive payloads.",
+        "Dimensions": [
+          {
+            "Name": "InstanceId",
+            "Value": {
+              "Ref": "InstanceId"
+            }
+          }
+        ],
+        "AlarmActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ],
+        "OKActions": [
+          {
+            "Ref": "Notifications"
+          }
+        ]
+      }
+    }
+  },
+  "Outputs": {
+    "TopicArn": {
+      "Value": {
+        "Ref": "Notifications"
+      }
+    },
+    "StatusAlarm": {
+      "Value": {
+        "Ref": "StatusAlarm"
+      }
+    },
+    "CpuAlarm": {
+      "Value": {
+        "Ref": "CpuAlarm"
+      }
+    },
+    "ApplicationAlarm": {
+      "Value": {
+        "Ref": "ApplicationAlarm"
+      }
+    }
+  }
+}

@@ -6,9 +6,9 @@ interface StatCardProps {
 }
 export function StatCard({ label, value, detail }: StatCardProps) {
   return (
-    <article className="min-w-0 rounded-lg border border-line bg-surface p-6">
+    <article className="stat-card">
       <h2 className="text-sm font-normal">{label}</h2>
-      <p className="mb-2 text-3xl font-semibold text-ink">{value}</p>
+      <p className="stat-value">{value}</p>
       {detail ? <p className="mb-0 text-xs">{detail}</p> : null}
     </article>
   );

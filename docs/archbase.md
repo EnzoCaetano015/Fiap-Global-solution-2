@@ -71,10 +71,10 @@ O comando `resolve` informa a raiz do bundle, seus exemplos e a origem. Leia `ma
 Os exemplos são orientação, não geração automática. Os oficiais podem usar aliases, bibliotecas, formulários ou cores que não existem nesta aplicação: adapte-os sem introduzir dependências desnecessárias. Páginas estáticas continuam sem hooks artificiais. Nenhum catálogo, recomendação, endpoint de escrita ou dado simulado foi ativado por esta instalação.
 
 ## Manutenção e verificação
-- `docs/verify-archbase.ps1` executa os dois doctors, valida resolução em 26 arquivos reais e verifica os hashes dos 41 arquivos dos patterns. A precedência de escopos é testada explicitamente.
+- `docs/verify-archbase.ps1` executa os dois doctors, valida resolução em 30 arquivos reais e verifica os hashes dos 41 arquivos dos patterns. A precedência de escopos é testada explicitamente.
 - Rules oficiais e seus blocos gerenciados devem ser atualizados pelo CLI, não editados manualmente.
 - Para adicionar um pattern novo a um diretório sem vínculo: na raiz da aplicação, use `arc add <id> <diretorio> --project-root . --plain`. Não substitua um bundle composto por uma camada isolada.
 - Customização intencional deve ocorrer nos bundles locais, mantendo as referências oficiais. Revise o diff, atualize os hashes do inventário e execute novamente a verificação.
 - `arc doctor` verifica configuração e integridade estrutural, não a correção semântica da aplicação. Build, testes e as verificações de arquitetura continuam com os comandos do README.
 
-Validação da instalação em 11/11/2026: dois diagnósticos, 26 resoluções e inventário passaram. Código executável e dependências não foram alterados nesta etapa.
+Validação da instalação em 11/11/2026: dois diagnósticos, 30 resoluções e inventário passaram. Código executável e dependências não foram alterados nesta etapa.

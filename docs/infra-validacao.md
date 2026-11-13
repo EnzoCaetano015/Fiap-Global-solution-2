@@ -16,11 +16,18 @@
 
 A reprodução em Linux expôs conversão implícita CRLF/LF em JSON com hash. O coletor agora grava o formato CRLF revisado explicitamente e os atributos Git preservam os bytes. Scripts Linux usam LF. Catálogo, snapshots e arquivos congelados foram preservados, sem reescrever seus hashes. Antes do próximo commit, reaplicar os atributos com git add --renormalize e revisar o diff, conforme data/README.md.
 
-## Ainda não comprovado
+## Implantação real — 12/11/2026
 
-Não houve execução da stack, criação de EC2/EBS/S3/VPC, execução do UserData no Amazon Linux, publicação no laboratório, teste do túnel SSM remoto, certificado HTTPS público, restauração após perda de EBS ou comprovação de disponibilidade/custos. Um change set não executado representa planejamento, não hospedagem funcional.
+- CloudFormation principal UPDATE_COMPLETE; monitoramento CREATE_COMPLETE. Amazon Linux 2023, Docker Compose 2.39.4, EBS montado e persistente. Bootstrap executado: pacote awscli-2 e verificação SHA-256 compatível com marcador binário dos checksums.
+- ZIP preserva permissões UNIX 0644 e Docker COPY atribui código/dados ao UID 10001. Importação offline de 92 unidades/14 fontes concluída; API e web em execução.
+- HTTPS público verificado com cadeia/SAN válidos, TLS 1.3, sem ignorar erros de certificado. Caddy configura SNI padrão para clientes que acessam por IPv4.
+- Chromium desktop e celular: orientação → CREAS → 32 unidades → detalhes/reload → indicadores 92. API na mesma origem HTTPS; sem erros JavaScript.
+- Sonda systemd publicou ApplicationHealthy=1. Três alarmes CloudWatch OK. Teste controlado ALARM→OK do alarme de CPU registrou ações SNS bem-sucedidas. Assinatura de e-mail PendingConfirmation: entrega ainda não comprovada.
+- Seis testes da infraestrutura passaram após ajuste de permissões do pacote; cfn-lint aprovou os dois templates. Caddy validou a configuração pública. App/padrões ArchBase e perfis congelados não foram alterados nesta implantação.
 
-O teste Linux usa imagem Debian slim; a configuração Amazon Linux do host está validada estruturalmente e sua execução precisa da implantação real. Não há teste com cidadãos ou medição de impacto social. O laboratório pode limitar serviços, tipos de instância, regiões e permissões; a sessão/credenciais têm duração limitada. Não existe backup externo agendado, autoscaling, alta disponibilidade ou pipeline GitHub Actions com credenciais.
+## Limites ainda não comprovados
+
+Não foi simulada perda/restauração do EBS nem comprovada disponibilidade contínua ou custos finais. Não existe backup externo agendado, autoscaling ou alta disponibilidade. Não há teste com cidadãos ou medição de impacto social. O laboratório e suas credenciais têm duração limitada; IP pode mudar. [Runbook e recursos](aws-operacao.md).
 
 ## Localização e reprodução
 

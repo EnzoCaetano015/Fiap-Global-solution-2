@@ -1,28 +1,11 @@
-# Plano AWS Academy — aguardando execução
+# AWS Academy — implantação executada
 
-- Perfil local verificado: `default`.
-- Conta Academy: `063386412529`; sessão STS assumida via role `voclabs`.
-- Região: `us-east-1`.
-- Stack: `perto-de-voce-academy`, estado `REVIEW_IN_PROGRESS`.
-- Change set: `awscli-cloudformation-package-deploy-1794445349`.
-- ARN: `arn:aws:cloudformation:us-east-1:063386412529:changeSet/awscli-cloudformation-package-deploy-1794445349/2fbd8d9f-c7bf-4c29-96a1-a46ff4725e8f`.
-- Validação remota: `CREATE_COMPLETE`, execução `AVAILABLE` (ainda não executado).
-- AMI AL2023 x86_64 fixada para este plano: `ami-09bf9dfeeb1e9adbc`.
-- Profile existente confirmado: `LabInstanceProfile`, associado a `LabRole`.
+A stack `perto-de-voce-academy` está em UPDATE_COMPLETE e a stack `perto-de-voce-monitoring` em CREATE_COMPLETE. Conferência em 12/11/2026 (Brasil). Conta 063386412529, região us-east-1, perfil local default. O change set inicial de revisão já foi executado; não representa uma ação pendente.
 
-São 11 adições planejadas: VPC, subnet, internet gateway, ligação do gateway, tabela de rotas, rota padrão, associação da subnet, security group, EC2, EBS persistente e bucket S3. A EC2 é `t3.small`, disco raiz criptografado gp3 de 24 GiB e disco persistente criptografado gp3 de 10 GiB. O security group inicia sem entrada pública; SSH/API não ficam expostos. Não cria IAM, NAT, balanceador, RDS ou ECS.
+Uma EC2 t3.small com Amazon Linux 2023 (AMI ami-09bf9dfeeb1e9adbc), raiz gp3 criptografada de 24 GiB e EBS persistente criptografado de 10 GiB. Bucket de artefatos privado, criptografado e versionado. Administração SSM com LabInstanceProfile/LabRole existentes; nenhuma role IAM nova.
 
-**Não houve provisionamento nem publicação da aplicação.** CloudFormation criou somente os metadados de revisão da stack e seu change set. Executá-lo poderá consumir os créditos do laboratório (EC2, armazenamento EBS/S3, IPv4 público e transferências conforme uso/regras da conta). Saldo e quota não foram comprovados. A disponibilidade regional de t3.small não garante autorização de lançamento.
+Após autorização explícita do aluno, somente TCP 80/443 foram abertos para 0.0.0.0/0. SSH, SQLite e porta 8000 não estão expostos. Publicação sem domínio com certificado público para o IPv4: https://184.198.227.186. Não há ALB, NAT, ECS, RDS ou Elastic IP.
 
-Após aprovação do plano, executar exatamente este change set com a sessão Academy ativa:
+CloudWatch possui alarmes de status EC2, CPU e saúde da aplicação. SNS criado e ações verificadas; assinatura de e-mail ainda pendente de confirmação pelo destinatário na última conferência.
 
-```powershell
-aws cloudformation execute-change-set --change-set-name arn:aws:cloudformation:us-east-1:063386412529:changeSet/awscli-cloudformation-package-deploy-1794445349/2fbd8d9f-c7bf-4c29-96a1-a46ff4725e8f --profile default --region us-east-1
-aws cloudformation wait stack-create-complete --stack-name perto-de-voce-academy --profile default --region us-east-1
-python infra/aws/manage.py status --profile default --region us-east-1 --account 063386412529
-python infra/aws/manage.py release --profile default --region us-east-1 --account 063386412529 --execute
-```
-
-Não execute automaticamente esta sequência apenas por ler o documento. Ela registra o próximo passo revisável: a execução depende da aprovação de provisionamento. Depois conferir SSM/Cloud-Init, catálogo e navegador. Acesso inicial via túnel SSM; nenhum domínio foi informado. Se o change set expirar, for removido ou a infraestrutura mudar, gerar e revisar outro plano.
-
-Operação, custos remanescentes de EBS/S3 retidos e encerramento estão em [infra/README.md](../infra/README.md). As credenciais não foram registradas no repositório.
+Recursos consomem créditos do laboratório. Não foi comprovado saldo disponível nem disponibilidade contínua. EBS e bucket são retidos na exclusão da stack. [Operação e IDs atuais](aws-operacao.md), [evidências](infra-validacao.md) e [infraestrutura](../infra/README.md).

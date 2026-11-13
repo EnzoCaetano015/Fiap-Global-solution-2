@@ -35,6 +35,8 @@ def package(output):
             if re.search(rb'(gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{50,}|AKIA[0-9A-Z]{16}|ASIA[0-9A-Z]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)', content):
                 raise ValueError('Potential credential in package: ' + str(path.relative_to(ROOT)))
             entry = zipfile.ZipInfo(path.relative_to(ROOT).as_posix(), date_time=(2026, 1, 1, 0, 0, 0))
+            entry.create_system = 3
+            entry.external_attr = (0o100644 << 16)
             entry.compress_type = zipfile.ZIP_DEFLATED
             archive.writestr(entry, content)
     sha = hashlib.sha256(temporary.read_bytes()).hexdigest()
@@ -53,7 +55,7 @@ def main():
     parser.add_argument('--instance-profile', default='LabInstanceProfile')
     parser.add_argument('--instance-type', default='t3.small', choices=['t3.small', 't3.medium', 't2.small', 't2.medium'])
     parser.add_argument('--public-cidr', help='Enable ports 80/443 for this CIDR. Omit to keep all public ingress closed.')
-    parser.add_argument('--site', default=':80', help=':80 for SSM preview, or a DNS hostname for automatic HTTPS.')
+    parser.add_argument('--site', default=':80', help=':80 for SSM preview, or a public IPv4/DNS hostname for automatic HTTPS.')
     parser.add_argument('--origin', default='http://localhost:8080')
     parser.add_argument('--execute', action='store_true', help='Explicitly allow resource creation or application replacement.')
     args = parser.parse_args()
@@ -66,18 +68,18 @@ def main():
     if not re.fullmatch(r'[a-zA-Z][-a-zA-Z0-9]{0,100}', args.stack):
         parser.error('Invalid stack name.')
     if args.site != ':80' and not re.fullmatch(r'[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?', args.site):
-        parser.error('--site must be :80 or a DNS hostname, without scheme/path.')
+        parser.error('--site must be :80 or a public IPv4/DNS hostname, without scheme/path.')
     if not re.fullmatch(r'https?://[A-Za-z0-9.:-]+', args.origin):
         parser.error('Invalid origin.')
     if args.public_cidr:
         import ipaddress
         ipaddress.IPv4Network(args.public_cidr, strict=True)
         if args.site == ':80':
-            parser.error('Public ingress requires a DNS hostname and HTTPS origin; use SSM for HTTP previews.')
+            parser.error('Public ingress requires a public IPv4/DNS hostname and HTTPS origin; use SSM for HTTP previews.')
         if args.origin != 'https://' + args.site:
             parser.error('Public origin must be https:// followed by the site hostname.')
     def aws(*parts):
-        result = subprocess.run(['aws', *parts, '--profile', args.profile, '--region', args.region, '--output', 'json', '--no-cli-pager'], capture_output=True, text=True)
+        result = subprocess.run(['aws', *parts, '--profile', args.profile, '--region', args.region, '--output', 'json', '--no-cli-pager'], capture_output=True, text=True, encoding='utf-8', env={**os.environ, 'PYTHONIOENCODING': 'utf-8', 'PYTHONUTF8': '1'})
         if result.returncode:
             raise RuntimeError(result.stderr.strip())
         if not result.stdout.strip():
@@ -128,7 +130,7 @@ def main():
         parser.error('Stack has no instance yet; execute the reviewed provisioning plan before releasing.')
     stack_parameters = {p['ParameterKey']: p['ParameterValue'] for p in stacks['Stacks'][0]['Parameters']}
     if stack_parameters.get('EnablePublicWeb') == 'true' and (args.site == ':80' or args.origin != 'https://' + args.site):
-        parser.error('This stack has public ingress: release requires a DNS hostname and matching HTTPS origin.')
+        parser.error('This stack has public ingress: release requires a public IPv4/DNS hostname and matching HTTPS origin.')
     instances = aws('ssm', 'describe-instance-information', '--filters', 'Key=InstanceIds,Values=' + outputs['InstanceId'])
     if not any(i['PingStatus'] == 'Online' for i in instances['InstanceInformationList']):
         raise RuntimeError('Instance is not online in SSM; inspect Academy role and bootstrap before releasing.')

@@ -40,3 +40,13 @@ Erros 422 têm detail com loc, msg e type, omitindo input. Strings em branco e p
 
 ## Compatibilidade
 UnitOut e rotas existentes foram preservados. Campos de paginação, ausência de distrito e rota de metadados foram acrescentados. Clientes devem interpretar `total` como total das correspondências, não como tamanho da página.
+
+## Qualidade documental
+
+`GET /api/v1/catalog/quality`: status/message como nos contratos existentes, `as_of` (data de referência UTC), `total_units` (inteiro ou null), `summary` (grupo global ou null), `by_type` e `by_source` (listas de grupos).
+
+Cada grupo contém `key` string estável, `label`, `source_url` (URL ou null), `total_units`, `fields`, `oldest_verified_on`, `newest_verified_on` e `unknown_verified_on_count`. As datas de conferência não são datas de atendimento ou de publicação. `fields` contém address, district, phone, email, opening_hours, latitude, longitude e verified_on. Cada campo retorna `present_count`, `missing_count` e `completeness`: proporção de 0 a 1, com seis casas, ou null se o grupo não tiver registros. Texto vazio/apenas espaços conta como ausente; coordenada zero é conhecida. A resposta não modifica dados persistidos.
+
+Base não carregada: total_units=null, summary=null e listas vazias. Base carregada vazia: total_units=0, grupo global com contagens zero e proporções null; fontes cadastradas continuam na lista com zero unidades. Fontes são preservadas por LEFT JOIN. Grupos por tipo e fonte somam o total global. COALESCE é usado somente em resultados de apresentação/agregação, sem substituir os NULL do catálogo.
+
+O endpoint não aceita nem persiste necessidades de cidadãos. Não mede cobertura territorial, demanda, vagas ou impacto social. Nenhum contrato anterior foi removido.

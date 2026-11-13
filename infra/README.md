@@ -86,7 +86,7 @@ Abra [localhost:8080](http://localhost:8080) enquanto o túnel estiver ativo. A 
 
 ## 5. Domínio e acesso público
 
-Defina um registro DNS A apontando para o IP público da EC2. O IP pode mudar depois de parar/iniciar o laboratório; sem Elastic IP, será preciso atualizar o DNS. Não compramos domínio nesta etapa.
+Defina um registro DNS A apontando para o IP público da EC2. O IP pode mudar depois de parar/iniciar o laboratório; sem Elastic IP, será preciso atualizar o DNS.
 
 ```powershell
 python infra/aws/manage.py plan --account 123456789012 --public-cidr 0.0.0.0/0 --site exemplo.seudominio.com --origin https://exemplo.seudominio.com

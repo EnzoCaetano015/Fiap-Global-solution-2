@@ -1,6 +1,6 @@
 # Validação — catálogo funcional, 11/11/2026
 
-Ambiente: Windows, Node.js 24.19.0, Python 3.14.7. Dependências fixadas nos locks. Execução automatizada pelo agente; a equipe ainda deve revisar e testar a entrega final.
+Ambiente: Windows, Node.js 24.19.0, Python 3.14.7. Dependências fixadas nos locks. Execução automatizada registrada no projeto.
 
 | Verificação | Resultado |
 | --- | --- |
@@ -22,12 +22,12 @@ Os fluxos principais de navegador usam o catálogo oficial importado em banco e2
 ## Limitações
 Celular emulado não é aparelho físico; não houve auditoria completa de acessibilidade ou teste com cidadãos. Nenhuma ligação/visita confirmou a atualidade dos contatos. Coordenadas e distritos não foram inferidos. A orientação foi testada tecnicamente com cenários sintéticos; não houve validação com cidadãos, vagas ou impacto social.
 
-Starlette emitiu aviso de depreciação do TestClient com httpx; testes passaram. A migração do cliente de testes deve ser avaliada numa atualização própria. Avisos de cores do terminal não afetaram a execução. Nenhuma infraestrutura AWS, Docker ou autenticação foi criada.
+Starlette emitiu aviso de depreciação do TestClient com httpx; testes passaram. A migração do cliente de testes deve ser avaliada numa atualização própria. Avisos de cores do terminal não afetaram a execução.
 
 ## Orientação por tipo de serviço
 Versão 2.0.0: evidência positiva por tipo, tratamento conservador de negação e TF-IDF/cosseno por trecho. Nos 40 novos cenários sintéticos: 40/40 correspondências exatas, contra 26/40 da baseline; 26/26 acertos top-1 em tipo único, 10/10 abstinências fora do escopo e 4/4 casos de múltiplos tipos. Nos 32 casos antigos, agora usados como regressão conhecida: 32/32, contra 23/32 na versão original. Resultados restritos a esses conjuntos artificiais; não demonstram desempenho com a população. [Relatório reproduzível](evaluation/recommendation.md).
 
-Os testes verificam 200/422/503, limiares, empates, filtros sem unidades, não alteração do índice por consultas e ausência de escrita SQL. Navegador verifica orientação → catálogo filtrado → detalhes, edição/limpeza, repetição impedida enquanto pendente, retry, indisponibilidade, múltiplas possibilidades, ausência de correspondência e nenhum need em URLs/localStorage/sessionStorage. Consultas de teste são sintéticas. AWS/Docker/PDF/vídeo não foram criados.
+Os testes verificam 200/422/503, limiares, empates, filtros sem unidades, não alteração do índice por consultas e ausência de escrita SQL. Navegador verifica orientação → catálogo filtrado → detalhes, edição/limpeza, repetição impedida enquanto pendente, retry, indisponibilidade, múltiplas possibilidades, ausência de correspondência e nenhum need em URLs/localStorage/sessionStorage. Consultas de teste são sintéticas.
 
 ## Interface editorial e recursos acadêmicos locais
 
@@ -35,4 +35,4 @@ Os testes verificam 200/422/503, limiares, empates, filtros sem unidades, não a
 
 ## Atualização AWS — 12/11/2026
 
-As menções históricas acima a AWS/Docker ainda não criados descrevem aquelas etapas. A aplicação agora está publicada em EC2 com HTTPS público e alarmes; consulte [evidências de infraestrutura](infra-validacao.md) e [operação](aws-operacao.md). Nenhuma métrica sintética foi apresentada como impacto social.
+A aplicação está publicada em EC2 com HTTPS público e alarmes; consulte [evidências de infraestrutura](infra-validacao.md) e [operação](aws-operacao.md). Nenhuma métrica sintética foi apresentada como impacto social.

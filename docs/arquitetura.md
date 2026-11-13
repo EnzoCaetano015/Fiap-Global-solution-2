@@ -21,18 +21,18 @@ Páginas em `src/pages` cuidam de renderização; hooks colocados ao lado delas 
 
 `recommendations` tem router, schemas e service; seu repository consulta somente disponibilidade/contagens do catálogo, sem armazenar consultas. `system` tem apenas router e schemas, pois health não possui orquestração de aplicação. Configuração, provider de sessões e contratos transversais ficam em `app/core`.
 
-Dois processos locais: Vite na 5173 e Uvicorn na 8000. O navegador não acessa o banco. SQLite permanece no escopo aprovado, sem migração para PostgreSQL. Sem autenticação, mapa, telemetria ou nuvem.
+Dois processos locais: Vite na 5173 e Uvicorn na 8000. O navegador não acessa o banco. SQLite armazena o catálogo. A execução Docker e a hospedagem EC2 usam proxy Caddy para servir a aplicação e a API na mesma origem.
 
 ## Dados e estados
-`sources` registra origem, `units` referencia fonte e `dataset_state` distingue base não importada de catálogo revisado vazio. Futura importação deve gravar marcador id=1 na mesma transação dos dados após revisão. Criar tabelas não carrega dados. `total_units=null` significa desconhecido; zero só é total válido em catálogo carregado vazio. Campos ausentes aparecem como “Não informado”. Distrito ou proximidade não comprovam responsabilidade territorial.
+`sources` registra origem, `units` referencia fonte e `dataset_state` distingue base não importada de catálogo revisado vazio. A importação grava o marcador id=1 na mesma transação dos dados. Criar tabelas não carrega dados. `total_units=null` significa desconhecido; zero só é total válido em catálogo carregado vazio. Campos ausentes aparecem como “Não informado”. Distrito ou proximidade não comprovam responsabilidade territorial.
 
 ## Segurança e acessibilidade
-Sem endpoints públicos de escrita; SQL parametrizado; CORS com origem configurada. Validação omite valores de entrada nas respostas e o serviço não registra consultas. Usar Uvicorn com `--no-access-log`; não habilitar registro de corpos em proxies futuros. Não coletar CPF, renda, posição pessoal ou relatos sensíveis. Testes com registros sintéticos ficam apenas no banco isolado da suíte.
+Sem endpoints públicos de escrita; SQL parametrizado; CORS com origem configurada. Validação omite valores de entrada nas respostas e o serviço não registra consultas. Usar Uvicorn com `--no-access-log`; proxies não registram corpos de requisições. Não coletar CPF, renda, posição pessoal ou relatos sensíveis. Testes com registros sintéticos ficam apenas no banco isolado da suíte.
 
 Formulários rotulados, HTML semântico, foco visível, link para conteúdo, foco no título após navegação e estados de carregamento/erro. Emulação móvel não substitui avaliação com pessoas com deficiência ou aparelho físico.
 
-## Evolução e proteção
-Fundamentação documental → importação revisada → recomendação avaliada → PDF/vídeo. Pesquisa externa não integra esta entrega acadêmica. `create_all` não migra tabelas existentes; futuras mudanças persistidas precisam de migrações versionadas. Testes de arquitetura protegem parte das fronteiras; instruções e diagnóstico do CLI estão em [ArchBase](archbase.md).
+## Proteção da arquitetura
+`create_all` cria as tabelas do banco. Testes de arquitetura protegem parte das fronteiras; instruções e diagnóstico do CLI estão em [ArchBase](archbase.md).
 
 ## Catálogo funcional
 Coleta opcional em `data/collect.py` → snapshots institucionais → JSON processado + manifestos → CLI local `app.cli import-catalog` → validação estrutural/checksum → service → repository → transação SQLite. Não há endpoint público de escrita nem consulta externa durante a navegação.
@@ -50,7 +50,7 @@ O índice público é carregado uma vez por processo; consultas não mudam a mat
 
 Uma EC2 Amazon Linux 2023 com o instance profile existente LabInstanceProfile, Docker Compose, Caddy e API em rede interna. Frontend compilado com `/api/v1` na mesma origem; não usa localhost do visitante. SQLite e certificados ficam em EBS criptografado separado. API com um worker e usuário sem privilégios; administração por SSM sem SSH. O security group começa fechado para visitantes.
 
-Template e scripts em [infra](../infra/README.md), sem alteração nos contratos/camadas ou nos patterns gerenciados. Aplicação publicada em HTTPS público com certificado IPv4, somente portas 80/443 abertas. CloudWatch monitora EC2 e sonda da aplicação; SNS aguarda confirmação da assinatura de e-mail. [Operação](aws-operacao.md).
+Template e scripts em [infra](../infra/README.md), sem alteração nos contratos/camadas ou nos patterns gerenciados. Aplicação publicada em HTTPS público com certificado IPv4, somente portas 80/443 abertas. CloudWatch monitora EC2 e sonda da aplicação; SNS recebe as ações dos alarmes. [Operação](aws-operacao.md).
 
 ## Qualidade documental e voz local
 

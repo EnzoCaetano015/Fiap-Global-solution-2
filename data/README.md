@@ -47,4 +47,4 @@ Não foram feitas visitas, ligações, validação com cidadãos ou confirmaçã
 
 Os JSON revisados usam bytes UTF-8 com CRLF, incluindo o terminador final; os hashes dos manifestos correspondem exatamente a esses bytes. `collect.py` passa a gravar esse formato explicitamente em todos os sistemas, sem alterar snapshots ou hashes já revisados. `.gitattributes` preserva os arquivos com hash no checkout e usa LF explicitamente para scripts shell.
 
-Ao preparar o próximo commit, reveja a normalização dos arquivos já rastreados: `git add --renormalize .` reaplica os atributos ao índice. Isso é necessário porque o Git anterior armazenava versões LF enquanto os hashes foram calculados sobre a cópia CRLF do Windows. Revise também suas outras alterações antes de adicionar tudo; esta etapa não criou commit nem alterou o índice por conta própria. Não recalcule silenciosamente hashes dos históricos congelados para esconder a diferença.
+Os atributos Git preservam os bytes dos arquivos com hash. A reconstrução e os testes conferem a integridade dos snapshots e históricos congelados.

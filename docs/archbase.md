@@ -68,7 +68,7 @@ $pageFile = (Resolve-Path src/frontend/src/pages/Search/Search.tsx).Path
 
 O comando `resolve` informa a raiz do bundle, seus exemplos e a origem. Leia `manifest.yaml` e os arquivos `.py.md`, `.ts.md` ou `.tsx.md` antes da alteração. Se preferir caminhos relativos, primeiro entre na raiz da aplicação; o CLI interpreta caminhos do argumento a partir do diretório atual.
 
-Os exemplos são orientação, não geração automática. Os oficiais podem usar aliases, bibliotecas, formulários ou cores que não existem nesta aplicação: adapte-os sem introduzir dependências desnecessárias. Páginas estáticas continuam sem hooks artificiais. Nenhum catálogo, recomendação, endpoint de escrita ou dado simulado foi ativado por esta instalação.
+Os exemplos são orientação, não geração automática. Os oficiais podem usar aliases, bibliotecas, formulários ou cores que não existem nesta aplicação: adapte-os sem introduzir dependências desnecessárias. Páginas estáticas continuam sem hooks artificiais.
 
 ## Manutenção e verificação
 - `docs/verify-archbase.ps1` executa os dois doctors, valida resolução em 30 arquivos reais e verifica os hashes dos 41 arquivos dos patterns. A precedência de escopos é testada explicitamente.
@@ -77,4 +77,4 @@ Os exemplos são orientação, não geração automática. Os oficiais podem usa
 - Customização intencional deve ocorrer nos bundles locais, mantendo as referências oficiais. Revise o diff, atualize os hashes do inventário e execute novamente a verificação.
 - `arc doctor` verifica configuração e integridade estrutural, não a correção semântica da aplicação. Build, testes e as verificações de arquitetura continuam com os comandos do README.
 
-Validação da instalação em 11/11/2026: dois diagnósticos, 30 resoluções e inventário passaram. Código executável e dependências não foram alterados nesta etapa.
+Validação da instalação em 11/11/2026: dois diagnósticos, 30 resoluções e inventário passaram.

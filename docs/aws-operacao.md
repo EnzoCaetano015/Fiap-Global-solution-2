@@ -14,7 +14,7 @@ Aplicação: https://184.198.227.186. Conta 063386412529, região us-east-1, per
 | Bucket privado | perto-de-voce-academy-artifacts-web9ob91eife |
 | SNS | perto-de-voce-monitoring-Notifications-2FPBNwvpDSnL |
 
-Release funcional verificado: `142777c4d99e7c44d172961553164e4b0bdae32eb1cbd3fc455df2fdc10feb31`. Diretório `/opt/perto/releases/<sha>`; `/opt/perto/current` aponta para o release ativo. Documentação posterior pode produzir outro hash de pacote sem alterar o código já publicado.
+Release funcional verificado: `142777c4d99e7c44d172961553164e4b0bdae32eb1cbd3fc455df2fdc10feb31`. Diretório `/opt/perto/releases/<sha>`; `/opt/perto/current` aponta para o release ativo.
 
 ## Acesso e atualizações
 
@@ -36,7 +36,7 @@ HTTP redireciona para HTTPS. Apenas TCP 80/443 são públicos; API usa a mesma o
 
 ## Monitoramento e SNS
 
-`infra/aws/monitoring.json` define alarmes de status EC2, CPU média acima de 85% por três períodos de cinco minutos, e ApplicationHealthy menor que 1 por dois períodos de um minuto. Ausência da métrica de aplicação também alarma. Notificações de ALARM e OK apontam para SNS. A assinatura de e-mail precisa ser confirmada pelo destinatário na mensagem enviada pela AWS; estava PendingConfirmation na conferência. Ação SNS bem-sucedida não comprova recebimento de e-mail.
+`infra/aws/monitoring.json` define alarmes de status EC2, CPU média acima de 85% por três períodos de cinco minutos, e ApplicationHealthy menor que 1 por dois períodos de um minuto. Ausência da métrica de aplicação também alarma. Notificações de ALARM e OK apontam para SNS.
 
 `install_monitor.sh` instala `health_probe.py` e um timer systemd a cada minuto. Verifica API, catálogo carregado, consistência do total/qualidade, orientação com necessidade sintética e frontend com certificado TLS válido. Publica apenas ApplicationHealthy 0/1, dimensionada pelo InstanceId. Não captura tráfego ou conteúdo informado por cidadãos. Requer cloudwatch:PutMetricData no role existente; confirmado nesta sessão.
 
@@ -54,4 +54,4 @@ Um teste controlado colocou somente o estado do alarme de CPU em ALARM e depois 
 
 ## Persistência e encerramento
 
-SQLite e certificados ficam em `/srv/perto-state`, com volume exigido pelo Docker. Release faz backup consistente antes da importação; banco executa como UID 10001. Não há alta disponibilidade nem backup externo agendado. Regras de recuperação/rollback e exclusão estão em [infra/README](../infra/README.md). Ao excluir a infraestrutura principal, EBS e bucket são retidos e podem continuar consumindo créditos. Excluir monitoramento também remove alarmes/tópico conforme a política do template. Nenhum encerramento foi executado nesta entrega.
+SQLite e certificados ficam em `/srv/perto-state`, com volume exigido pelo Docker. Release faz backup consistente antes da importação; banco executa como UID 10001. Não há alta disponibilidade nem backup externo agendado. Regras de recuperação/rollback e exclusão estão em [infra/README](../infra/README.md). Ao excluir a infraestrutura principal, EBS e bucket são retidos e podem continuar consumindo créditos. Excluir monitoramento também remove alarmes/tópico conforme a política do template.

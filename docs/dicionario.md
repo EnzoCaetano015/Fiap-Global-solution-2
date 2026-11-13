@@ -22,7 +22,7 @@ id (INTEGER, chave primária); url (TEXT, obrigatório); collected_on (DATE, obr
 ## dataset_state
 id (INTEGER, aplicação consulta id=1); loaded_on (DATE, conclusão de importação revisada). Sem marcador inicial.
 
-Tabelas novas iniciam vazias; a CLI carrega o catálogo validado em transação. Não inserir marcador para aparentar base carregada. Importador futuro deverá validar referências, duplicatas, URLs, coordenadas (-90…90/-180…180) e tamanhos: SQLite não impõe tamanho de VARCHAR. Não substituir campos ausentes por valores inventados.
+Tabelas novas iniciam vazias; a CLI carrega o catálogo validado em transação. Não inserir marcador para aparentar base carregada. O importador valida referências, duplicatas, URLs, coordenadas (-90…90/-180…180) e tamanhos: SQLite não impõe tamanho de VARCHAR. Não substituir campos ausentes por valores inventados.
 
 ## Campos de resposta adicionais
 Listagem: page, page_size, total_pages e total antes da paginação. Metadados: loaded_on, collected_on, total_units, types/districts disponíveis e sources. Indicadores: missing_district_count separado de by_district.

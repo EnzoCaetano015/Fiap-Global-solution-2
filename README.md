@@ -19,7 +19,7 @@ Perto de Você — trabalho individual.
 ## 👨‍🎓 Integrantes:
 
 - <a href="https://github.com/EnzoCaetano015">Enzo Caetano Peracio Rodrigues</a> — único integrante.
-- **Turma:** pendente de informação.
+- **Turma:** Tecnologia em Inteligência Artificial (On-Line).
 
 ## 👩‍🏫 Professores:
 
@@ -33,7 +33,7 @@ O **Perto de Você** é uma POC CitizenTech para ajudar moradores de São Paulo 
 
 O catálogo reúne **92 unidades oficiais**: 54 CRAS, 32 CREAS e 6 Centros POP, com coleta documental em 11/11/2026. Distrito e coordenadas permanecem desconhecidos quando não informados nas fontes. Conferência documental não equivale a confirmação por telefone ou visita.
 
-A orientação é informativa: não determina elegibilidade, vagas, prioridade social ou garantia de atendimento. Os ODS **1, 10 e 11** são vínculos propostos; os indicadores técnicos não comprovam impacto social. Pesquisa externa não integra esta entrega acadêmica.
+A orientação é informativa: não determina elegibilidade, vagas, prioridade social ou garantia de atendimento. Os ODS **1, 10 e 11** são vínculos propostos; os indicadores técnicos não comprovam impacto social. A fundamentação é documental, baseada nas fontes oficiais.
 
 Na avaliação técnica, a versão 2 acertou 40/40 novos cenários sintéticos, contra 26/40 da baseline. Esse resultado é restrito ao conjunto artificial e não representa precisão geral com cidadãos. Evidências e limitações estão nos relatórios vinculados abaixo.
 
@@ -70,8 +70,8 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 - **[Dados e fontes](data/README.md)** — origem, tratamento, cobertura e limitações.
 - **[Orientação explicável](docs/recomendacao.md)** e **[avaliação reproduzível](docs/evaluation/recommendation.md)**.
 - **[Testes e evidências](docs/validacao.md)** e **[matriz da GS/ODS](docs/requisitos.md)**.
-- **Vídeo demonstrativo:** pendente; será produzido em etapa posterior.
-- **PDF único de entrega:** pendente; será produzido em etapa posterior.
+- **Vídeo demonstrativo:**
+- **[Documentação do projeto](docs/entrega/Perto-de-Voce-Global-Solution.pdf)**
 
 ### 🧠 Decisões Técnicas
 
@@ -87,10 +87,9 @@ React/TypeScript/Vite/Tailwind → controllers TanStack Query → FastAPI Router
 
 ### 📢 Observações Gerais
 
-- **Participação na Competição:** [ ] Sim, aceitamos participar / [ ] Não vamos participar. **Decisão pendente do aluno.**
-- Trabalho individual, conforme informado pelo aluno. O enunciado menciona 3–5 integrantes e a plataforma informa mínimo 1; nenhum integrante adicional foi inventado.
-- Repositório privado com convite enviado somente a `fiap-tutoria`. Na última conferência, o aceite estava pendente. [Estado do acesso](docs/github.md).
-- PDF e vídeo permanecem para etapas posteriores. Aplicação publicada em EC2 no AWS Academy com Docker Compose, HTTPS, CloudWatch e SNS. A assinatura de e-mail dos alertas aguarda confirmação do destinatário. Não há mapa funcional ou autenticação nesta versão.
+- Trabalho individual de Enzo Caetano Peracio Rodrigues.
+- [Organização do repositório](docs/github.md).
+- Aplicação publicada em EC2 no AWS Academy com Docker Compose, HTTPS, CloudWatch e SNS.
 - O modelo consulta somente perfis públicos versionados; necessidades são processadas em memória, sem armazenamento, analytics ou envio a provedores externos.
 
 ## 🔧 Como executar o código

@@ -57,7 +57,7 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 
 ### 🔗 Links do Projeto
 
-- **[Aplicação no AWS Academy](https://184.198.227.186)** — HTTPS público; depende do Learner Lab ativo.
+- **[Aplicação no AWS Academy](https://3.81.31.107)** — HTTPS público; depende do Learner Lab ativo.
 - **[Operação AWS](docs/aws-operacao.md)** — acesso, monitoramento e recuperação.
 - **[Interface e acessibilidade](docs/interface-e-acessibilidade.md)** — visual editorial e leitura por voz local.
 - **[Conteúdos do semestre](docs/conteudos-semestre.md)** — disciplinas, evidências e limites.
@@ -70,7 +70,7 @@ Abaixo encontra-se a descrição da organização da raiz do projeto e a finalid
 - **[Dados e fontes](data/README.md)** — origem, tratamento, cobertura e limitações.
 - **[Orientação explicável](docs/recomendacao.md)** e **[avaliação reproduzível](docs/evaluation/recommendation.md)**.
 - **[Testes e evidências](docs/validacao.md)** e **[matriz da GS/ODS](docs/requisitos.md)**.
-- **Vídeo demonstrativo:**
+- **Vídeo demonstrativo:** https://youtu.be/fLEL84lqeiU
 - **[Documentação do projeto](docs/entrega/Perto-de-Voce-Global-Solution.pdf)**
 
 ### 🧠 Decisões Técnicas

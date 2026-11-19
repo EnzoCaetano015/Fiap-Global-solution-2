@@ -30,4 +30,4 @@ A V2 utiliza evidência positiva por tipo, tratamento conservador de negação e
 
 As consultas são processadas em memória. Testes verificam contratos, abstenção, múltiplos tipos, filtros sem unidades e ausência de escrita SQL. Indicadores de qualidade preservam campos desconhecidos e distinguem completude documental de atendimento.
 
-Vídeo demonstrativo:
+Vídeo demonstrativo: https://youtu.be/fLEL84lqeiU
